@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { getProductShippingDescription } from '../src/config/shipping.js';
+import { getProductPaymentDescription } from '../src/config/installments.js';
 import { CATEGORIES, PRODUCTS } from '../src/data/products.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -39,14 +41,9 @@ function buildRichDescription(product) {
       ? ` Características destacadas: ${specsList.join(', ')}.`
       : '';
 
-  const shippingText = product.freeShipping
-    ? 'Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco.'
-    : 'Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores.';
+  const shippingText = getProductShippingDescription(product);
 
-  const paymentText =
-    product.installments > 1
-      ? `Podés pagarlo en hasta ${product.installments} cuotas sin interés, efectivo o transferencia.`
-      : 'Aceptamos efectivo, transferencia y todos los medios de pago.';
+  const paymentText = getProductPaymentDescription(product);
 
   return `${product.title} — Producto nuevo de nuestra sección ${catLabel} en TiendaLibre.${specsText} ${shippingText} ${paymentText} Pedilo directo por WhatsApp con atención personalizada.`;
 }

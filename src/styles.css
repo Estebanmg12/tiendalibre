@@ -865,6 +865,78 @@ a {
 }
 
 /* Floating WhatsApp Button */
+.ml-web-cta {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 50;
+  isolation: isolate;
+  background: #2d3277;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  padding: 12px 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 14px;
+  white-space: nowrap;
+  box-shadow: 0 6px 20px rgba(45, 50, 119, 0.34);
+  animation: ml-web-cta-heartbeat 3s ease-in-out infinite;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.ml-web-cta::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  z-index: -1;
+  border: 2px solid #3483fa;
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+  animation: ml-web-cta-ring 3s ease-out infinite;
+}
+
+.ml-web-cta:hover {
+  background: #242961;
+  filter: brightness(1.12);
+}
+
+.ml-web-cta:focus-visible {
+  outline: 3px solid #ffe600;
+  outline-offset: 4px;
+}
+
+@keyframes ml-web-cta-ring {
+  0% {
+    transform: scale(0.98);
+    opacity: 0.7;
+  }
+  25%,
+  100% {
+    transform: scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes ml-web-cta-heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  5%,
+  20% {
+    transform: scale(1.08);
+  }
+  10%,
+  15%,
+  25% {
+    transform: scale(1);
+  }
+}
+
 .ml-wa-float {
   position: fixed;
   right: 20px;
@@ -953,6 +1025,19 @@ a {
 }
 
 @media (max-width: 480px) {
+  .ml-web-cta {
+    left: 12px;
+    bottom: 18px;
+    gap: 6px;
+    padding: 11px 12px;
+    font-size: 12px;
+  }
+  .ml-wa-float {
+    right: 12px;
+    bottom: 18px;
+    padding: 11px 14px;
+    font-size: 12px;
+  }
   .ml-benefits {
     grid-template-columns: 1fr;
   }
@@ -961,5 +1046,20 @@ a {
   }
   .ml-cart-label {
     display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .ml-web-cta {
+    bottom: 74px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ml-web-cta,
+  .ml-web-cta::after,
+  .ml-wa-float {
+    animation: none;
+    transition: none;
   }
 }

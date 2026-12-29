@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   CreditCard,
   MessageCircle,
+  MonitorUp,
   ShieldCheck,
   Sparkles,
   Truck,
@@ -11,6 +12,7 @@ import Header from './components/Header';
 import ProductCard from './components/ProductCard';
 import ProductModal from './components/ProductModal';
 import { STORE_CONFIG, buildWhatsAppUrl, formatARS } from './config/store';
+import { FREE_SHIPPING_THRESHOLD } from './config/shipping';
 import { CATEGORIES, PRODUCTS } from './data/products';
 
 const CART_STORAGE_KEY = 'tiendalibre_cart_v1';
@@ -125,7 +127,7 @@ export default function App() {
       if (selectedCategory !== 'todas' && p.category !== selectedCategory) {
         return false;
       }
-      if (onlyFreeShipping && !p.freeShipping) {
+      if (onlyFreeShipping && p.price <= FREE_SHIPPING_THRESHOLD) {
         return false;
       }
       if (q) {
@@ -191,6 +193,9 @@ export default function App() {
 
   const generalWaUrl = buildWhatsAppUrl(
     `¡Hola! Quisiera hacer una consulta sobre un producto de ${STORE_CONFIG.name}.`
+  );
+  const webCreationWaUrl = buildWhatsAppUrl(
+    '¡Hola! Quiero consultar por la creación de una página web.'
   );
 
   return (
@@ -284,8 +289,11 @@ export default function App() {
                       fontWeight: 700,
                     }}
                   >
-                    Envío gratis • {featuredDeal.installments} cuotas sin
-                    interés
+                    Envío gratis en compras superiores a{' '}
+                    {formatARS(FREE_SHIPPING_THRESHOLD)} •{' '}
+                    {featuredDeal.installments > 1
+                      ? `${featuredDeal.installments} cuotas sin interés`
+                      : 'Efectivo o transferencia'}
                   </div>
                 </div>
               </div>
@@ -315,7 +323,9 @@ export default function App() {
             </div>
             <div>
               <p className="ml-benefit-title">Envíos rápidos</p>
-              <p className="ml-benefit-sub">Gratis en productos seleccionados</p>
+              <p className="ml-benefit-sub">
+                En compras superiores a {formatARS(FREE_SHIPPING_THRESHOLD)}
+              </p>
             </div>
           </div>
 
@@ -431,6 +441,18 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      {/* Floating website creation button */}
+      <a
+        href={webCreationWaUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="ml-web-cta"
+        aria-label="Consultá por la creación de tu página web por WhatsApp"
+      >
+        <MonitorUp size={19} aria-hidden="true" />
+        <span>Creamos tu página web</span>
+      </a>
 
       {/* Floating WhatsApp Button */}
       <a

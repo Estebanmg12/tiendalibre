@@ -6,6 +6,10 @@ import {
   buildWhatsAppUrl,
   formatARS,
 } from '../config/store';
+import {
+  amountUntilFreeShipping,
+  hasFreeShipping,
+} from '../config/shipping';
 
 export default function CartDrawer({
   isOpen,
@@ -25,6 +29,7 @@ export default function CartDrawer({
   if (!isOpen) return null;
 
   const total = items.reduce((sum, item) => sum + item.price * item.quantity, 0);
+  const freeShipping = hasFreeShipping(total);
 
   const handleCheckoutWhatsApp = (e) => {
     e.preventDefault();
@@ -269,6 +274,19 @@ export default function CartDrawer({
                 {formatARS(total)}
               </span>
             </div>
+
+            <p
+              style={{
+                margin: '0 0 12px',
+                fontSize: '13px',
+                fontWeight: 600,
+                color: freeShipping ? 'var(--ml-green)' : 'var(--ml-muted)',
+              }}
+            >
+              {freeShipping
+                ? '¡Tu pedido tiene envío gratis!'
+                : `Sumá ${formatARS(amountUntilFreeShipping(total))} para obtener envío gratis`}
+            </p>
 
             <button
               type="submit"

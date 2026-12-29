@@ -13,6 +13,10 @@ import {
   buildWhatsAppUrl,
   formatARS,
 } from '../config/store';
+import {
+  amountUntilFreeShipping,
+  hasFreeShipping,
+} from '../config/shipping';
 
 export default function ProductModal({ product, onClose, onAddToCart }) {
   const [qty, setQty] = useState(1);
@@ -31,6 +35,7 @@ export default function ProductModal({ product, onClose, onAddToCart }) {
       : 0;
 
   const total = product.price * qty;
+  const freeShipping = hasFreeShipping(total);
 
   const handleOrderWhatsApp = () => {
     const url = buildWhatsAppUrl(buildSingleProductMessage(product, qty));
@@ -147,9 +152,12 @@ export default function ProductModal({ product, onClose, onAddToCart }) {
               )}
             </div>
 
-            <div className="ml-card-installments" style={{ fontSize: '14px' }}>
-              en {product.installments}x {formatARS(product.price / product.installments)} sin interés
-            </div>
+            {product.installments > 1 && (
+              <div className="ml-card-installments" style={{ fontSize: '14px' }}>
+                en {product.installments}x{' '}
+                {formatARS(product.price / product.installments)} sin interés
+              </div>
+            )}
 
             <div
               style={{
@@ -157,16 +165,16 @@ export default function ProductModal({ product, onClose, onAddToCart }) {
                 alignItems: 'center',
                 gap: '8px',
                 marginTop: '14px',
-                color: 'var(--ml-green)',
+                color: freeShipping ? 'var(--ml-green)' : 'var(--ml-muted)',
                 fontWeight: 700,
                 fontSize: '14px',
               }}
             >
               <Truck size={18} />
               <span>
-                {product.freeShipping
-                  ? 'Envío gratis a domicilio o retiro en persona'
-                  : 'Envío a coordinar o retiro sin cargo'}
+                {freeShipping
+                  ? 'Envío gratis en este pedido'
+                  : `Sumá ${formatARS(amountUntilFreeShipping(total))} al pedido para obtener envío gratis`}
               </span>
             </div>
 

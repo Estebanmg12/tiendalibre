@@ -1,4 +1,8 @@
-import { applyProfitMargin } from '../config/store.js';
+import { getProductShippingDescription, hasFreeShipping } from '../config/shipping.js';
+import {
+  getInstallments,
+  getProductPaymentDescription,
+} from '../config/installments.js';
 
 export const CATEGORIES = [
   { id: 'todas', label: 'Todas' },
@@ -20,7 +24,6 @@ const RAW_PRODUCTS = [
     "id": "img-20261224-wa0005",
     "title": "Manteles Antimanchas Colores Lisos",
     "category": "hogar",
-    "costPrice": 10500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -42,13 +45,13 @@ const RAW_PRODUCTS = [
     "description": "Manteles Antimanchas Colores Lisos — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 3mtros. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "3MTROS"
-    ]
+    ],
+    "price": 13700
   },
   {
     "id": "img-20261224-wa0011",
     "title": "Conservadora (22 Litros)",
     "category": "termos",
-    "costPrice": 28500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -65,13 +68,13 @@ const RAW_PRODUCTS = [
     "description": "Conservadora (22 Litros) — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: 22 litros. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "22 LITROS"
-    ]
+    ],
+    "price": 37100
   },
   {
     "id": "img-20261224-wa0012",
     "title": "Set De Cubiertos X 24 Pcs",
     "category": "bazar",
-    "costPrice": 12500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -91,13 +94,13 @@ const RAW_PRODUCTS = [
       "6 TENEDOR",
       "6 CUCHARAS",
       "6 CUCHARITAS"
-    ]
+    ],
+    "price": 16300
   },
   {
     "id": "img-20261224-wa0014",
     "title": "Set De Cubiertos Tramontina X. 24pcs",
     "category": "bazar",
-    "costPrice": 16500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -117,13 +120,13 @@ const RAW_PRODUCTS = [
       "6 TENEDOR",
       "6 CUCHARAS",
       "6 CUCHARITAS"
-    ]
+    ],
+    "price": 21500
   },
   {
     "id": "img-20261224-wa0015",
     "title": "Conservadora 28 Litro",
     "category": "termos",
-    "costPrice": 33000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -138,13 +141,13 @@ const RAW_PRODUCTS = [
       "/products/conservadora-28-litro.webp"
     ],
     "description": "Conservadora 28 Litro — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 42900
   },
   {
     "id": "img-20261224-wa0016",
     "title": "Copas Labradas X 6",
     "category": "bazar",
-    "costPrice": 14500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -159,13 +162,13 @@ const RAW_PRODUCTS = [
       "/products/copas-labradas-x-6.webp"
     ],
     "description": "Copas Labradas X 6 — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 18900
   },
   {
     "id": "img-20261224-wa0018",
     "title": "Platos De Porcelana (24cm · Playos)",
     "category": "bazar",
-    "costPrice": 28500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -183,13 +186,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "24CM",
       "PLAYOS"
-    ]
+    ],
+    "price": 37100
   },
   {
     "id": "img-20261224-wa0017",
     "title": "Platos De Porcelana (hondos · 24cm)",
     "category": "bazar",
-    "costPrice": 28500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -207,13 +210,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "HONDOS",
       "24CM"
-    ]
+    ],
+    "price": 37100
   },
   {
     "id": "img-20261224-wa0019",
     "title": "Platos Porcelana (blanco Liso · Playos)",
     "category": "bazar",
-    "costPrice": 31500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -232,13 +235,13 @@ const RAW_PRODUCTS = [
       "BLANCO LISO",
       "PLAYOS",
       "24CM"
-    ]
+    ],
+    "price": 41000
   },
   {
     "id": "img-20261224-wa0020",
     "title": "Platos De Porcelana Playos X 6 Unidades",
     "category": "bazar",
-    "costPrice": 18500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -253,13 +256,13 @@ const RAW_PRODUCTS = [
       "/products/platos-de-porcelana-playos-x-6-unidades.webp"
     ],
     "description": "Platos De Porcelana Playos X 6 Unidades — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 24100
   },
   {
     "id": "img-20261224-wa0022",
     "title": "Copas X 6 (vidrio)",
     "category": "bazar",
-    "costPrice": 20500,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -279,13 +282,13 @@ const RAW_PRODUCTS = [
     "description": "Copas X 6 (vidrio) — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Vidrio. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "VIDRIO"
-    ]
+    ],
+    "price": 26700
   },
   {
     "id": "img-20261224-wa0026",
     "title": "Platos Playos 10 Unidades 27cm",
     "category": "bazar",
-    "costPrice": 32000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -300,13 +303,13 @@ const RAW_PRODUCTS = [
       "/products/platos-playos-10-unidades-27cm.webp"
     ],
     "description": "Platos Playos 10 Unidades 27cm — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 41600
   },
   {
     "id": "img-20261224-wa0029",
     "title": "Bateria Recargable",
     "category": "tecnologia",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -321,13 +324,13 @@ const RAW_PRODUCTS = [
       "/products/bateria-recargable.webp"
     ],
     "description": "Bateria Recargable — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 17600
   },
   {
     "id": "img-20261224-wa0030",
     "title": "Set De Cubiertos X 30 Pcs",
     "category": "bazar",
-    "costPrice": 19500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -348,13 +351,13 @@ const RAW_PRODUCTS = [
       "6 CUCHARAS",
       "6 TENEDOR POSTRE",
       "6 CUCHARAS POSTRE"
-    ]
+    ],
+    "price": 25400
   },
   {
     "id": "img-20261224-wa0031",
     "title": "Vasos Choperos",
     "category": "termos",
-    "costPrice": 10500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -369,13 +372,13 @@ const RAW_PRODUCTS = [
       "/products/vasos-choperos.webp"
     ],
     "description": "Vasos Choperos — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 13700
   },
   {
     "id": "img-20261224-wa0032",
     "title": "Foco Led (panel Solar · Bateria Recargable)",
     "category": "tecnologia",
-    "costPrice": 15500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -394,13 +397,13 @@ const RAW_PRODUCTS = [
       "PANEL SOLAR",
       "BATERIA RECARGABLE",
       "ENTRADA USB"
-    ]
+    ],
+    "price": 20200
   },
   {
     "id": "img-20261224-wa0033",
     "title": "Botella De Agua (termica · Doble Pico)",
     "category": "termos",
-    "costPrice": 11800,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -419,13 +422,13 @@ const RAW_PRODUCTS = [
       "TERMICA",
       "DOBLE PICO",
       "1lt"
-    ]
+    ],
+    "price": 15300
   },
   {
     "id": "img-20261224-wa0059",
     "title": "Vasitos Para Tere Vidrio",
     "category": "termos",
-    "costPrice": 7500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -441,13 +444,13 @@ const RAW_PRODUCTS = [
       "/products/vasitos-para-tere-vidrio-2.webp"
     ],
     "description": "Vasitos Para Tere Vidrio — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 9800
   },
   {
     "id": "img-20261224-wa0061",
     "title": "Fibras Dible Punta (48 Pcs)",
     "category": "libreria",
-    "costPrice": 11500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -464,13 +467,13 @@ const RAW_PRODUCTS = [
     "description": "Fibras Dible Punta (48 Pcs) — Producto nuevo de nuestra sección Librería en TiendaLibre. Características destacadas: 48 Pcs. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "48 Pcs"
-    ]
+    ],
+    "price": 15000
   },
   {
     "id": "img-20261224-wa0062",
     "title": "Vasos Cerveceros (termico · 473ml)",
     "category": "termos",
-    "costPrice": 5500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -488,13 +491,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "TERMICO",
       "473ML"
-    ]
+    ],
+    "price": 7200
   },
   {
     "id": "img-20261224-wa0063",
     "title": "Set De Taper X. 4 Unidades",
     "category": "bazar",
-    "costPrice": 8000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -509,13 +512,13 @@ const RAW_PRODUCTS = [
       "/products/set-de-taper-x-4-unidades.webp"
     ],
     "description": "Set De Taper X. 4 Unidades — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 10400
   },
   {
     "id": "img-20261226-wa0029",
     "title": "Hoppy (900ml · Estampados Floreados)",
     "category": "termos",
-    "costPrice": 9500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -535,13 +538,13 @@ const RAW_PRODUCTS = [
       "900ml",
       "ESTAMPADOS FLOREADOS",
       "TERMICO"
-    ]
+    ],
+    "price": 12400
   },
   {
     "id": "img-20261226-wa0031",
     "title": "Galon + Vaso + Bombilla",
     "category": "termos",
-    "costPrice": 28500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -558,13 +561,13 @@ const RAW_PRODUCTS = [
     "description": "Galon + Vaso + Bombilla — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: 1,900ml. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "1,900ml"
-    ]
+    ],
+    "price": 37100
   },
   {
     "id": "img-20261226-wa0032",
     "title": "Ventilador De Techo 3 Paletas",
     "category": "hogar",
-    "costPrice": 40000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -579,13 +582,13 @@ const RAW_PRODUCTS = [
       "/products/ventilador-de-techo-3-paletas.webp"
     ],
     "description": "Ventilador De Techo 3 Paletas — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 52000
   },
   {
     "id": "img-20261226-wa0051",
     "title": "Platos Discontinuos X (5 Unidades ▫️)",
     "category": "bazar",
-    "costPrice": 15000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -605,13 +608,13 @@ const RAW_PRODUCTS = [
     "description": "Platos Discontinuos X (5 Unidades ▫️) — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 5 unidades ▫️. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "5 UNIDADES ▫️"
-    ]
+    ],
+    "price": 19500
   },
   {
     "id": "img-20261226-wa0055",
     "title": "Platos Cuadrado Por Unidades",
     "category": "bazar",
-    "costPrice": 4000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -627,13 +630,13 @@ const RAW_PRODUCTS = [
       "/products/platos-cuadrado-por-unidades-2.webp"
     ],
     "description": "Platos Cuadrado Por Unidades — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 5200
   },
   {
     "id": "img-20261226-wa0057",
     "title": "Humidificador",
     "category": "hogar",
-    "costPrice": 10500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -648,13 +651,13 @@ const RAW_PRODUCTS = [
       "/products/humidificador.webp"
     ],
     "description": "Humidificador — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 13700
   },
   {
     "id": "img-20261226-wa0058",
     "title": "Galon + Vaso+ Bombilla",
     "category": "termos",
-    "costPrice": 24500,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -672,13 +675,13 @@ const RAW_PRODUCTS = [
     "description": "Galon + Vaso+ Bombilla — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: 1,5Lt. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "1,5Lt"
-    ]
+    ],
+    "price": 31900
   },
   {
     "id": "img-20261226-wa0060",
     "title": "Vasos X 6 Unidades",
     "category": "termos",
-    "costPrice": 4500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -695,13 +698,13 @@ const RAW_PRODUCTS = [
     "description": "Vasos X 6 Unidades — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: Vidrio. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "VIDRIO"
-    ]
+    ],
+    "price": 5900
   },
   {
     "id": "img-20261226-wa0061",
     "title": "Taper Porcelana X 3",
     "category": "bazar",
-    "costPrice": 12700,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -716,13 +719,13 @@ const RAW_PRODUCTS = [
       "/products/taper-porcelana-x-3.webp"
     ],
     "description": "Taper Porcelana X 3 — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 16500
   },
   {
     "id": "img-20261226-wa0062",
     "title": "Escurridor De Platos (2 Niveles · Aceroinoxidable)",
     "category": "bazar",
-    "costPrice": 28500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -740,13 +743,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "2 NIVELES",
       "ACEROINOXIDABLE"
-    ]
+    ],
+    "price": 37100
   },
   {
     "id": "img-20261226-wa0092",
     "title": "Sillitas Plegable (25cm Alto. · Hasta 80kl)",
     "category": "hogar",
-    "costPrice": 10500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -764,13 +767,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "25CM alto.",
       "HASTA 80KL"
-    ]
+    ],
+    "price": 13700
   },
   {
     "id": "img-20261226-wa0093",
     "title": "Veladores Led",
     "category": "tecnologia",
-    "costPrice": 4500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -785,13 +788,13 @@ const RAW_PRODUCTS = [
       "/products/veladores-led.webp"
     ],
     "description": "Veladores Led — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 5900
   },
   {
     "id": "img-20261228-wa0007",
     "title": "Compresor Portátil",
     "category": "tecnologia",
-    "costPrice": 28500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -806,13 +809,13 @@ const RAW_PRODUCTS = [
       "/products/compresor-portatil.webp"
     ],
     "description": "Compresor Portátil — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 37100
   },
   {
     "id": "img-20261228-wa0008",
     "title": "Saca Pelusas",
     "category": "hogar",
-    "costPrice": 10300,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -827,13 +830,13 @@ const RAW_PRODUCTS = [
       "/products/saca-pelusas.webp"
     ],
     "description": "Saca Pelusas — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 13400
   },
   {
     "id": "img-20261228-wa0009",
     "title": "Nebulizador Portatil (2 Mascarilla · 1 Pipeta)",
     "category": "belleza",
-    "costPrice": 9000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -852,13 +855,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "2 MASCARILLA",
       "1 PIPETA"
-    ]
+    ],
+    "price": 11700
   },
   {
     "id": "img-20261228-wa0011",
     "title": "Pileta (1500lt · 1,89cm X 1,89cm X 42 Cm)",
     "category": "hogar",
-    "costPrice": 81500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -876,13 +879,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "1500lt",
       "1,89cm X 1,89cm x 42 cm"
-    ]
+    ],
+    "price": 106000
   },
   {
     "id": "img-20261228-wa0012",
     "title": "Parlante (usb · Bateria Recargable)",
     "category": "tecnologia",
-    "costPrice": 28500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -900,13 +903,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "USB",
       "BATERIA RECARGABLE"
-    ]
+    ],
+    "price": 37100
   },
   {
     "id": "img-20261228-wa0013",
     "title": "Parlante (bateria Recargable · Usb)",
     "category": "tecnologia",
-    "costPrice": 13800,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -926,13 +929,13 @@ const RAW_PRODUCTS = [
       "USB",
       "FM",
       "LUCES"
-    ]
+    ],
+    "price": 17900
   },
   {
     "id": "img-20261228-wa0014",
     "title": "Parlante Luo (bateria Recargable · Porta Celular)",
     "category": "tecnologia",
-    "costPrice": 14700,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -950,13 +953,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "BATERIA RECARGABLE",
       "PORTA CELULAR"
-    ]
+    ],
+    "price": 19100
   },
   {
     "id": "img-20261228-wa0015",
     "title": "Parlante Luo",
     "category": "tecnologia",
-    "costPrice": 38500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -971,13 +974,13 @@ const RAW_PRODUCTS = [
       "/products/parlante-luo.webp"
     ],
     "description": "Parlante Luo — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 50100
   },
   {
     "id": "img-20261228-wa0016",
     "title": "Parlante Luo (38cm)",
     "category": "tecnologia",
-    "costPrice": 37500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -994,13 +997,13 @@ const RAW_PRODUCTS = [
     "description": "Parlante Luo (38cm) — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: 38Cm. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "38Cm"
-    ]
+    ],
+    "price": 48800
   },
   {
     "id": "img-20261228-wa0018",
     "title": "Vasos Quencher (1,2lt · Pico De Plastico)",
     "category": "termos",
-    "costPrice": 11500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1018,13 +1021,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "1,2lt",
       "PICO DE PLASTICO"
-    ]
+    ],
+    "price": 15000
   },
   {
     "id": "img-20261228-wa0019",
     "title": "Ventilador (5 Paletas)",
     "category": "hogar",
-    "costPrice": 38000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1041,13 +1044,13 @@ const RAW_PRODUCTS = [
     "description": "Ventilador (5 Paletas) — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 5 paletas. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "5 PALETAS"
-    ]
+    ],
+    "price": 49400
   },
   {
     "id": "img-20261228-wa0027",
     "title": "Botella De Agua (aceroinoxidable · Termico)",
     "category": "termos",
-    "costPrice": 8000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1065,13 +1068,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "ACEROINOXIDABLE",
       "TERMICO"
-    ]
+    ],
+    "price": 10400
   },
   {
     "id": "img-20261228-wa0114",
     "title": "Sabanas Diseño Americano Torero Premiun Twin 1 1/2 150x23cm 105x200cm 50 X 70 Cm",
     "category": "hogar",
-    "costPrice": 21000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -1096,13 +1099,13 @@ const RAW_PRODUCTS = [
       "1 SABANA SUPERIOR",
       "1 SABANA AJUSTABLE",
       "1 FUNDA DE ALMOHADAS"
-    ]
+    ],
+    "price": 27300
   },
   {
     "id": "img-20261228-wa0139",
     "title": "Sabana Diseño Americano Torero Premiun Full 2plaza 200x 230cm 140x200+40cm 50 X 70cm",
     "category": "hogar",
-    "costPrice": 23000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -1127,13 +1130,13 @@ const RAW_PRODUCTS = [
       "1 SABANA SUPERIOR",
       "1 SABANA AJUSTABLE",
       "2 FUNDAS DE ALMOHADAS"
-    ]
+    ],
+    "price": 29900
   },
   {
     "id": "img-20261228-wa0146",
     "title": "Cabina Para Uñas (led/uv · 48 Wt)",
     "category": "belleza",
-    "costPrice": 18800,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1151,13 +1154,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "LED/UV",
       "48 WT"
-    ]
+    ],
+    "price": 24400
   },
   {
     "id": "img-20261228-wa0150",
     "title": "Foco Camara",
     "category": "tecnologia",
-    "costPrice": 21000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -1172,13 +1175,13 @@ const RAW_PRODUCTS = [
       "/products/foco-camara.webp"
     ],
     "description": "Foco Camara — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
-    "specs": []
+    "specs": [],
+    "price": 27300
   },
   {
     "id": "img-20261228-wa0151",
     "title": "Kit Peluquera (planchita · Buclera)",
     "category": "belleza",
-    "costPrice": 26500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1198,13 +1201,13 @@ const RAW_PRODUCTS = [
       "BUCLERA",
       "PEINE",
       "450°"
-    ]
+    ],
+    "price": 34500
   },
   {
     "id": "img-20261228-wa0153",
     "title": "Planchita (luo · 950°)",
     "category": "belleza",
-    "costPrice": 13000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1222,13 +1225,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "LUO",
       "950°"
-    ]
+    ],
+    "price": 16900
   },
   {
     "id": "obed-img-20261226-wa0006",
     "title": "Set de 3 Moldes para Torta Desmontables (24, 26 y 28 cm)",
     "category": "bazar",
-    "costPrice": 14500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1246,13 +1249,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "3 medidas: 24, 26 y 28 cm",
       "Antiadherentes"
-    ]
+    ],
+    "price": 18900
   },
   {
     "id": "obed-img-20261226-wa0009",
     "title": "Planchita de Cabello Digital 450°F",
     "category": "belleza",
-    "costPrice": 16000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1270,13 +1273,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Temperatura hasta 450°F",
       "Display LED digital"
-    ]
+    ],
+    "price": 20800
   },
   {
     "id": "obed-img-20261226-wa0010",
     "title": "Cepillo Secador Alisador Dinax",
     "category": "belleza",
-    "costPrice": 13000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1294,13 +1297,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Seca, alisa y da volumen",
       "Cerdas mixtas"
-    ]
+    ],
+    "price": 16900
   },
   {
     "id": "obed-img-20261226-wa0011",
     "title": "Reposera Plegable Reforzada Apoyabrazos de Madera",
     "category": "hogar",
-    "costPrice": 27000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1318,13 +1321,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Estructura reforzada",
       "Apoyabrazos de madera"
-    ]
+    ],
+    "price": 35100
   },
   {
     "id": "obed-img-20261226-wa0012",
     "title": "Anafe Eléctrico Doble Hornalla MAST 2000W",
     "category": "bazar",
-    "costPrice": 26000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1342,13 +1345,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Potencia 2000W",
       "2 hornallas espiral regulables"
-    ]
+    ],
+    "price": 33800
   },
   {
     "id": "obed-img-20261226-wa0013",
     "title": "Aspiradora Portátil Inalámbrica DFO",
     "category": "hogar",
-    "costPrice": 10500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1366,13 +1369,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Función soplado y aspirado",
       "Carga USB"
-    ]
+    ],
+    "price": 13700
   },
   {
     "id": "obed-img-20261226-wa0014",
     "title": "Multímetro Digital INGCO DM360011 CAT III 600V",
     "category": "herramientas",
-    "costPrice": 22000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -1390,13 +1393,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "2000 cuentas",
       "Incluye puntas de prueba y pilas"
-    ]
+    ],
+    "price": 28600
   },
   {
     "id": "obed-img-20261226-wa0015",
     "title": "Anafe a Gas Chamalux Luana 4 Hornallas Vidrio Templado",
     "category": "electro",
-    "costPrice": 130000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1414,13 +1417,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "4 hornallas",
       "Mesada de vidrio templado negro"
-    ]
+    ],
+    "price": 169000
   },
   {
     "id": "obed-img-20261226-wa0016",
     "title": "Mini Cámara de Seguridad WiFi Dinax Link",
     "category": "tecnologia",
-    "costPrice": 13000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1438,13 +1441,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Conexión WiFi",
       "Visión nocturna"
-    ]
+    ],
+    "price": 16900
   },
   {
     "id": "obed-img-20261226-wa0017",
     "title": "Torre de Sonido Ken Brown Boom 10 Bluetooth LED",
     "category": "tecnologia",
-    "costPrice": 280000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1462,13 +1465,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Batería 12V 4500mAh",
       "Entrada guitarra y micrófono, TWS"
-    ]
+    ],
+    "price": 364000
   },
   {
     "id": "obed-img-20261226-wa0018",
     "title": "Set Utensilios de Cocina Silicona + Cuchillos + Tabla 19 Piezas",
     "category": "bazar",
-    "costPrice": 29000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1486,13 +1489,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "19 piezas con mango de madera",
       "Incluye tabla y cuchillos"
-    ]
+    ],
+    "price": 37700
   },
   {
     "id": "obed-img-20261226-wa0019",
     "title": "Secador de Pelo Profesional Suono 2000W",
     "category": "belleza",
-    "costPrice": 18500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1510,13 +1513,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Potencia 2000W",
       "Incluye difusor, boquilla y 2 peines"
-    ]
+    ],
+    "price": 24100
   },
   {
     "id": "obed-img-20261226-wa0020",
     "title": "Ventilador de Techo LED Retráctil con Control Remoto",
     "category": "hogar",
-    "costPrice": 81999,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1534,13 +1537,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Aspas retráctiles transparentes",
       "Luz LED 3 tonos + control remoto"
-    ]
+    ],
+    "price": 106600
   },
   {
     "id": "obed-img-20261226-wa0023",
     "title": "Taladro Atornillador Inalámbrico 20V + 2 Baterías + Maletín",
     "category": "herramientas",
-    "costPrice": 51000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1558,13 +1561,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "20V con 2 baterías de litio",
       "Incluye brocas, puntas, dados y maletín"
-    ]
+    ],
+    "price": 66300
   },
   {
     "id": "obed-img-20261226-wa0024",
     "title": "Silla de Camping Plegable con Apoyabrazos y Posavasos",
     "category": "hogar",
-    "costPrice": 19000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1582,13 +1585,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Estructura metálica plegable",
       "Posavasos integrado"
-    ]
+    ],
+    "price": 24700
   },
   {
     "id": "obed-img-20261226-wa0034",
     "title": "Pava Hervidora Eléctrica MAST Acero Inoxidable 2L",
     "category": "bazar",
-    "costPrice": 11900,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1606,13 +1609,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Capacidad 2 litros",
       "Cuerpo de acero inoxidable"
-    ]
+    ],
+    "price": 15500
   },
   {
     "id": "obed-img-20261226-wa0035",
     "title": "Sillón Director / Reposera Plegable Tejida",
     "category": "hogar",
-    "costPrice": 27000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1630,13 +1633,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Cinta tejida reforzada",
       "Apoyabrazos de madera"
-    ]
+    ],
+    "price": 35100
   },
   {
     "id": "obed-img-20261226-wa0036",
     "title": "Desmalezadora a Gasolina Energy 52cc 1450W",
     "category": "herramientas",
-    "costPrice": 125000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1654,13 +1657,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Motor 52cc 1.45kW",
       "Incluye arnés y accesorios"
-    ]
+    ],
+    "price": 162500
   },
   {
     "id": "obed-img-20261226-wa0038",
     "title": "Máquina de Donas Eléctrica Dinax",
     "category": "bazar",
-    "costPrice": 23000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -1678,13 +1681,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Placas antiadherentes",
       "Cocción rápida"
-    ]
+    ],
+    "price": 29900
   },
   {
     "id": "obed-img-20261226-wa0039",
     "title": "Combo Cuidado Personal 3 en 1 Dinax Style",
     "category": "belleza",
-    "costPrice": 58000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1702,13 +1705,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "1 afeitadora USB",
       "2 cortadoras de cabello profesionales USB"
-    ]
+    ],
+    "price": 75400
   },
   {
     "id": "obed-img-20261226-wa0041",
     "title": "Fábrica Raviolera + Cortante de Pastas Waggs",
     "category": "bazar",
-    "costPrice": 22000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -1726,13 +1729,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Acero inoxidable",
       "Incluye cortante de pastas"
-    ]
+    ],
+    "price": 28600
   },
   {
     "id": "obed-img-20261226-wa0042",
     "title": "Dispenser Automático de Agua USB",
     "category": "bazar",
-    "costPrice": 8900,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1750,13 +1753,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Carga USB-C",
       "Manguera de silicona"
-    ]
+    ],
+    "price": 11600
   },
   {
     "id": "obed-img-20261226-wa0043",
     "title": "Sierra Caladora Profesional Salkor 800W SKPR8000",
     "category": "herramientas",
-    "costPrice": 46000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1774,13 +1777,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "800W velocidad variable",
       "4 posiciones pendulares, base aluminio"
-    ]
+    ],
+    "price": 59800
   },
   {
     "id": "obed-img-20261226-wa0045",
     "title": "Caja de Herramientas Profesional 46 Piezas 1/4\"",
     "category": "herramientas",
-    "costPrice": 12800,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -1798,13 +1801,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "46 piezas cromo vanadio",
       "Llave crique, tubos y puntas"
-    ]
+    ],
+    "price": 16600
   },
   {
     "id": "obed-img-20261226-wa0047",
     "title": "Juego de 3 Sartenes Antiadherentes Tramontina Linz",
     "category": "bazar",
-    "costPrice": 25000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1822,13 +1825,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "3 piezas Starflon Max",
       "Mango baquelita antitérmico"
-    ]
+    ],
+    "price": 32500
   },
   {
     "id": "obed-img-20261226-wa0048",
     "title": "Juego Mesa Plegable + 2 Sillas Símil Madera",
     "category": "hogar",
-    "costPrice": 65000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1846,13 +1849,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Mesa + 2 sillas plegables",
       "Estructura metálica liviana"
-    ]
+    ],
+    "price": 84500
   },
   {
     "id": "obed-img-20261226-wa0050",
     "title": "Bordeadora Eléctrica Petri P-35",
     "category": "herramientas",
-    "costPrice": 58000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1870,13 +1873,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Industria Argentina",
       "Empuñadura ergonómica"
-    ]
+    ],
+    "price": 75400
   },
   {
     "id": "obed-img-20261226-wa0075",
     "title": "Lavarropas Semiautomático Drean 5 kg",
     "category": "electro",
-    "costPrice": 158000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1894,13 +1897,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Capacidad 5 kg",
       "7 programas de lavado"
-    ]
+    ],
+    "price": 205400
   },
   {
     "id": "obed-img-20261226-wa0076",
     "title": "Smart TV RCA 40 Pulgadas Full HD",
     "category": "electro",
-    "costPrice": 344000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1918,13 +1921,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Pantalla 40 pulgadas",
       "Google TV / Apps integradas"
-    ]
+    ],
+    "price": 447200
   },
   {
     "id": "obed-img-20261226-wa0077",
     "title": "Desmalezadora Naftera Lüsqtoff LD52-7 52cc",
     "category": "herramientas",
-    "costPrice": 146000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1942,13 +1945,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Motor 52cc",
       "Uso intensivo"
-    ]
+    ],
+    "price": 189800
   },
   {
     "id": "obed-img-20261226-wa0078",
     "title": "Bicicleta Infantil Rosa Rodado 12 con Rueditas",
     "category": "rodados",
-    "costPrice": 68000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1966,13 +1969,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Rodado 12 con rueditas",
       "Incluye canasto"
-    ]
+    ],
+    "price": 88400
   },
   {
     "id": "obed-img-20261226-wa0079",
     "title": "Bicicleta Infantil Fireman Rodado 12 con Rueditas",
     "category": "rodados",
-    "costPrice": 68000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -1990,13 +1993,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Rodado 12 con rueditas",
       "Canasto delantero"
-    ]
+    ],
+    "price": 88400
   },
   {
     "id": "obed-img-20261228-wa0022",
     "title": "Bicicleta Mountain Bike Tigris Rodado 29",
     "category": "rodados",
-    "costPrice": 230000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2014,13 +2017,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Rodado 29",
       "Frenos a disco y suspensión delantera"
-    ]
+    ],
+    "price": 299000
   },
   {
     "id": "obed-img-20261228-wa0028",
     "title": "Torno Eléctrico para Uñas Salon Nails",
     "category": "belleza",
-    "costPrice": 19000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2038,13 +2041,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Recargable",
       "Incluye set de fresas y limas"
-    ]
+    ],
+    "price": 24700
   },
   {
     "id": "obed-img-20261228-wa0029",
     "title": "Secador de Pelo Alta Velocidad",
     "category": "belleza",
-    "costPrice": 14500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2062,13 +2065,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Motor alta velocidad",
       "Incluye boquilla concentradora"
-    ]
+    ],
+    "price": 18900
   },
   {
     "id": "obed-img-20261228-wa0030",
     "title": "Máquina de Algodón de Azúcar OM",
     "category": "bazar",
-    "costPrice": 50000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2086,13 +2089,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Ideal para eventos y hogar",
       "Incluye cuchara medidora"
-    ]
+    ],
+    "price": 65000
   },
   {
     "id": "obed-img-20261228-wa0031",
     "title": "Máquina de Coser OM SM-505 12 Puntadas",
     "category": "hogar",
-    "costPrice": 55000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2110,13 +2113,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "12 tipos de puntadas",
       "Incluye pedal y accesorios"
-    ]
+    ],
+    "price": 71500
   },
   {
     "id": "obed-img-20261228-wa0032",
     "title": "Pistola Aplicadora de Silicona Lüsqtoff PASL22-8",
     "category": "herramientas",
-    "costPrice": 8500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2133,13 +2136,13 @@ const RAW_PRODUCTS = [
     "description": "Pistola Aplicadora de Silicona Lüsqtoff PASL22-8 — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Estructura metálica reforzada. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Estructura metálica reforzada"
-    ]
+    ],
+    "price": 11100
   },
   {
     "id": "obed-img-20261228-wa0033",
     "title": "Cortapelo 3 en 1 Pro Recargable OM-7213",
     "category": "belleza",
-    "costPrice": 20000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -2157,13 +2160,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Pelo, barba y nariz",
       "Batería recargable"
-    ]
+    ],
+    "price": 26000
   },
   {
     "id": "obed-img-20261228-wa0034",
     "title": "Cortapelo Profesional Dragón 805 Pantalla Digital",
     "category": "belleza",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2181,13 +2184,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Pantalla LED de batería",
       "Carga USB-C, 120 min autonomía"
-    ]
+    ],
+    "price": 17600
   },
   {
     "id": "obed-img-20261228-wa0035",
     "title": "Cables de Arranque Puente Batería 800AMP con Bolso",
     "category": "herramientas",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2205,13 +2208,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Capacidad 800AMP",
       "Incluye bolso de transporte"
-    ]
+    ],
+    "price": 17600
   },
   {
     "id": "obed-img-20261228-wa0036",
     "title": "Parlante Portátil X-2652 Bluetooth",
     "category": "tecnologia",
-    "costPrice": 15500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2229,13 +2232,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Conexión Bluetooth",
       "Carga USB-C"
-    ]
+    ],
+    "price": 20200
   },
   {
     "id": "obed-img-20261228-wa0037",
     "title": "Cortapelo Trimmer Vintage T9 Profesional",
     "category": "belleza",
-    "costPrice": 8909,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2253,13 +2256,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Cuerpo metálico grabado",
       "Carga USB + peines"
-    ]
+    ],
+    "price": 11600
   },
   {
     "id": "obed-img-20261228-wa0038",
     "title": "Bolso Térmico Conservadora Portátil",
     "category": "termos",
-    "costPrice": 12500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2277,13 +2280,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Interior térmico aislante",
       "Correa regulable"
-    ]
+    ],
+    "price": 16300
   },
   {
     "id": "obed-img-20261228-wa0039",
     "title": "Botitas Cortas Mujer Beige con Dije",
     "category": "calzado",
-    "costPrice": 15000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2301,13 +2304,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Cierre lateral",
       "Base track antideslizante"
-    ]
+    ],
+    "price": 19500
   },
   {
     "id": "obed-img-20261228-wa0040",
     "title": "Mini Proyector LED Portátil con Control Remoto",
     "category": "tecnologia",
-    "costPrice": 60000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2325,13 +2328,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Soporte giratorio 180°",
       "Incluye control remoto y fuente"
-    ]
+    ],
+    "price": 78000
   },
   {
     "id": "obed-img-20261228-wa0042",
     "title": "Depiladora Multifunción 4 en 1 OM-6055",
     "category": "belleza",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2349,13 +2352,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "4 cabezales intercambiables",
       "Carga USB"
-    ]
+    ],
+    "price": 17600
   },
   {
     "id": "obed-img-20261228-wa0043",
     "title": "Micrófono Dinámico Netmak con Cable",
     "category": "tecnologia",
-    "costPrice": 18500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2373,13 +2376,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Interruptor ON/OFF",
       "Incluye cable"
-    ]
+    ],
+    "price": 24100
   },
   {
     "id": "obed-img-20261228-wa0044",
     "title": "Cortador y Rallador de Verduras Multifunción 16 Piezas",
     "category": "bazar",
-    "costPrice": 14500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2397,13 +2400,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "16 piezas intercambiables",
       "Contenedor transparente"
-    ]
+    ],
+    "price": 18900
   },
   {
     "id": "obed-img-20261228-wa0046",
     "title": "Parlante Radio Retro Bluetooth Portátil Verde",
     "category": "tecnologia",
-    "costPrice": 15000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2421,13 +2424,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Diseño retro con manija",
       "Bluetooth + Radio FM"
-    ]
+    ],
+    "price": 19500
   },
   {
     "id": "obed-img-20261228-wa0049",
     "title": "Hidrolavadora Lüsqtoff HL1400-7 1400W",
     "category": "herramientas",
-    "costPrice": 102000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2445,13 +2448,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Potencia 1400W",
       "Incluye lanza, pistola y manguera"
-    ]
+    ],
+    "price": 132600
   },
   {
     "id": "obed-img-20261228-wa0050",
     "title": "Masajeador Facial y Cuello Antiarrugas LED ES-1081",
     "category": "belleza",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2469,13 +2472,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Luz pulsada LED",
       "Reductor de arrugas"
-    ]
+    ],
+    "price": 17600
   },
   {
     "id": "obed-img-20261228-wa0051",
     "title": "Mini Climatizador Enfriador de Aire Portátil USB-C",
     "category": "hogar",
-    "costPrice": 24000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -2493,13 +2496,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Depósito de agua superior",
       "Alimentación USB-C"
-    ]
+    ],
+    "price": 31200
   },
   {
     "id": "obed-img-20261228-wa0052",
     "title": "Depiladora Femenina Recargable Lady Shaver",
     "category": "belleza",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2517,13 +2520,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Doble hoja suave",
       "Recargable por cable"
-    ]
+    ],
+    "price": 17600
   },
   {
     "id": "obed-img-20261228-wa0053",
     "title": "Perchero Porta Llaves Metálico \"Welcome\"",
     "category": "hogar",
-    "costPrice": 5000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2541,13 +2544,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Metal negro",
       "7 ganchos"
-    ]
+    ],
+    "price": 6500
   },
   {
     "id": "obed-img-20261228-wa0054",
     "title": "Licuadora Portátil USB Recargable Doble Vaso",
     "category": "bazar",
-    "costPrice": 14500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2565,13 +2568,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Incluye 2 vasos",
       "Carga USB"
-    ]
+    ],
+    "price": 18900
   },
   {
     "id": "obed-img-20261228-wa0055",
     "title": "Tenaza Pinza Profesional Atlas",
     "category": "herramientas",
-    "costPrice": 2000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2589,13 +2592,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Cromo vanadio",
       "Mango ergonómico"
-    ]
+    ],
+    "price": 2600
   },
   {
     "id": "obed-img-20261228-wa0056",
     "title": "Botas Altas Mujer Marrón con Hebilla y Taco",
     "category": "calzado",
-    "costPrice": 30000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2613,13 +2616,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Cierre lateral completo",
       "Taco bloque"
-    ]
+    ],
+    "price": 39000
   },
   {
     "id": "obed-img-20261228-wa0057",
     "title": "Batidora de Mano Luma Bella 7 Velocidades 180W",
     "category": "bazar",
-    "costPrice": 20000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -2637,13 +2640,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "7 velocidades, 180W",
       "Incluye batidores y amasadores"
-    ]
+    ],
+    "price": 26000
   },
   {
     "id": "obed-img-20261228-wa0058",
     "title": "Mini Parlante Bluetooth RGB Greatnice GTS-1468",
     "category": "tecnologia",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2661,13 +2664,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Anillo de luz RGB",
       "Correa de transporte"
-    ]
+    ],
+    "price": 17600
   },
   {
     "id": "obed-img-20261228-wa0059",
     "title": "Botinetas Mujer Marrón Taco Fino con Hebillas",
     "category": "calzado",
-    "costPrice": 25000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2685,13 +2688,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Doble hebilla metálica",
       "Cierre lateral"
-    ]
+    ],
+    "price": 32500
   },
   {
     "id": "obed-img-20261228-wa0060",
     "title": "Horno Eléctrico Lüsqtoff 45 Litros",
     "category": "electro",
-    "costPrice": 128000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2709,13 +2712,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Capacidad 45 litros",
       "Control de temperatura y timer"
-    ]
+    ],
+    "price": 166400
   },
   {
     "id": "obed-img-20261228-wa0061",
     "title": "Hidrolavadora Portátil Inalámbrica a Batería",
     "category": "herramientas",
-    "costPrice": 49000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2733,13 +2736,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Inalámbrica con batería",
       "Incluye manguera, filtro y rociador"
-    ]
+    ],
+    "price": 63700
   },
   {
     "id": "obed-img-20261228-wa0062",
     "title": "Microondas Tramontina Digital 28 Litros",
     "category": "electro",
-    "costPrice": 169000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2757,13 +2760,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Capacidad 28 litros",
       "Panel digital con cocción rápida"
-    ]
+    ],
+    "price": 219700
   },
   {
     "id": "obed-img-20261228-wa0071",
     "title": "Afeitadora Eléctrica Rotativa Dinax Style 3 Cabezales",
     "category": "belleza",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2781,13 +2784,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "3 cabezales flotantes",
       "Recargable"
-    ]
+    ],
+    "price": 17600
   },
   {
     "id": "obed-img-20261228-wa0072",
     "title": "Parlante Portátil Bluetooth con Linterna LED Lateral",
     "category": "tecnologia",
-    "costPrice": 18500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2805,13 +2808,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Linterna integrada",
       "Manija rígida de transporte"
-    ]
+    ],
+    "price": 24100
   },
   {
     "id": "obed-img-20261228-wa0073",
     "title": "Comedero Bebedero Doble Elevado para Mascotas Sweetheart",
     "category": "mascotas",
-    "costPrice": 12900,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2829,13 +2832,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "2 bowls de acero inoxidable",
       "Base elevada"
-    ]
+    ],
+    "price": 16800
   },
   {
     "id": "obed-img-20261228-wa0077",
     "title": "Timbre Inalámbrico Inteligente a Control Remoto",
     "category": "hogar",
-    "costPrice": 9000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2852,13 +2855,13 @@ const RAW_PRODUCTS = [
     "description": "Timbre Inalámbrico Inteligente a Control Remoto — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Fácil instalación sin cables. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Fácil instalación sin cables"
-    ]
+    ],
+    "price": 11700
   },
   {
     "id": "obed-img-20261228-wa0081",
     "title": "Heladera con Freezer Drean",
     "category": "electro",
-    "costPrice": 600000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2875,13 +2878,13 @@ const RAW_PRODUCTS = [
     "description": "Heladera con Freezer Drean — Producto nuevo de nuestra sección Electrodomésticos en TiendaLibre. Características destacadas: Doble puerta con freezer superior. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Doble puerta con freezer superior"
-    ]
+    ],
+    "price": 780000
   },
   {
     "id": "obed-img-20261228-wa0083",
     "title": "Hidrolavadora Eléctrica Trent",
     "category": "herramientas",
-    "costPrice": 84000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2898,13 +2901,13 @@ const RAW_PRODUCTS = [
     "description": "Hidrolavadora Eléctrica Trent — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Incluye rociador de espuma y lanza. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Incluye rociador de espuma y lanza"
-    ]
+    ],
+    "price": 109200
   },
   {
     "id": "obed-img-20261228-wa0084",
     "title": "Freezer Horizontal Enova 300 Litros",
     "category": "electro",
-    "costPrice": 650000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2922,13 +2925,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Capacidad 300 litros",
       "Ruedas de traslado"
-    ]
+    ],
+    "price": 845000
   },
   {
     "id": "obed-img-20261228-wa0085",
     "title": "Bicicleta Paseo Dama Rodado 26 con Canasto",
     "category": "rodados",
-    "costPrice": 181000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2946,13 +2949,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Rodado 26 cuadro M hierro",
       "Canasto y portaequipaje"
-    ]
+    ],
+    "price": 235300
   },
   {
     "id": "obed-img-20261228-wa0088",
     "title": "Bicicleta Infantil Hot Wheels Rodado 16 Benotto",
     "category": "rodados",
-    "costPrice": 200000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -2970,13 +2973,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Rodado 16",
       "Edad recomendada +5 años"
-    ]
+    ],
+    "price": 260000
   },
   {
     "id": "obed-img-20261228-wa0089",
     "title": "Mesa Plegable Portátil para Notebook / Desayuno",
     "category": "hogar",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -2994,13 +2997,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Ranura para tablet/celular",
       "Patas plegables"
-    ]
+    ],
+    "price": 17600
   },
   {
     "id": "obed-img-20261228-wa0090",
     "title": "Bolso Transportador Mochila Cápsula para Mascotas",
     "category": "mascotas",
-    "costPrice": 18500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -3018,13 +3021,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Ventana burbuja acrílica",
       "Orificios de ventilación"
-    ]
+    ],
+    "price": 24100
   },
   {
     "id": "obed-img-20261228-wa0091",
     "title": "Triciclo Infanti con Capota y Barral",
     "category": "rodados",
-    "costPrice": 126000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -3042,13 +3045,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Capota solar y manija direccional",
       "Canasto trasero"
-    ]
+    ],
+    "price": 163800
   },
   {
     "id": "obed-img-20261228-wa0092",
     "title": "Motosierra Naftera Gardenplus GP",
     "category": "herramientas",
-    "costPrice": 112000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -3066,13 +3069,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Motor naftero",
       "Uso jardinería y poda"
-    ]
+    ],
+    "price": 145600
   },
   {
     "id": "obed-img-20261228-wa0093",
     "title": "Estante Organizador de Baño Sobre Inodoro 3 Niveles",
     "category": "hogar",
-    "costPrice": 24000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -3090,13 +3093,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "3 estantes amplios",
       "Aprovecha el espacio sobre el inodoro"
-    ]
+    ],
+    "price": 31200
   },
   {
     "id": "obed-img-20261228-wa0094",
     "title": "Perchero Zapatero Metálico 4 Niveles (30x155x30cm)",
     "category": "hogar",
-    "costPrice": 22000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -3114,13 +3117,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Estructura metálica negra",
       "Medidas: 30x155x30 cm"
-    ]
+    ],
+    "price": 28600
   },
   {
     "id": "obed-img-20261228-wa0095",
     "title": "Perchero Esquinero Organizador 3 Estantes",
     "category": "hogar",
-    "costPrice": 22000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -3138,13 +3141,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Diseño esquinero",
       "3 estantes + ganchos"
-    ]
+    ],
+    "price": 28600
   },
   {
     "id": "obed-img-20261228-wa0096",
     "title": "Soporte Fijo de Pared para TV 26\" a 63\"",
     "category": "tecnologia",
-    "costPrice": 9000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -3162,13 +3165,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Para TVs de 26\" a 63\"",
       "Incluye kit de tornillos"
-    ]
+    ],
+    "price": 11700
   },
   {
     "id": "obed-img-20261228-wa0097",
     "title": "Soporte Articulado Móvil de Pared para TV",
     "category": "tecnologia",
-    "costPrice": 11500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -3186,13 +3189,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Brazo articulado extensible",
       "Incluye tornillería"
-    ]
+    ],
+    "price": 15000
   },
   {
     "id": "obed-img-20261228-wa0098",
     "title": "Estéreo Auto Suono Bluetooth USB FM con Control Remoto",
     "category": "tecnologia",
-    "costPrice": 21000,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -3210,13 +3213,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "60Wx4, Bluetooth, USB, SD, FM",
       "Incluye control remoto"
-    ]
+    ],
+    "price": 27300
   },
   {
     "id": "obed-img-20261228-wa0099",
     "title": "Atornillador Inalámbrico USB con Maletín y Puntas",
     "category": "herramientas",
-    "costPrice": 18000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -3234,13 +3237,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Carga USB",
       "Maletín con puntas, tubos y alargue flexible"
-    ]
+    ],
+    "price": 23400
   },
   {
     "id": "obed-img-20261228-wa0100",
     "title": "Zapatero Organizador Móvil con Rueditas 4 Niveles",
     "category": "hogar",
-    "costPrice": 13500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -3258,13 +3261,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Medidas: 57x72x19 cm",
       "Con rueditas"
-    ]
+    ],
+    "price": 17600
   },
   {
     "id": "obed-img-20261228-wa0101",
     "title": "Aro de Luz RGB 30cm con Trípode",
     "category": "tecnologia",
-    "costPrice": 15000,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -3282,13 +3285,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Diámetro 30 cm",
       "Tonalidades RGB + luz cálida/fría"
-    ]
+    ],
+    "price": 19500
   },
   {
     "id": "obed-img-20261228-wa0102",
     "title": "Parlante Portátil Greatnice GTS-1591 12\" RGB + Micrófono",
     "category": "tecnologia",
-    "costPrice": 105000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -3306,13 +3309,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Woofer 12 pulgadas con carrito",
       "Incluye micrófono y control remoto"
-    ]
+    ],
+    "price": 136500
   },
   {
     "id": "obed-img-20261228-wa0104",
     "title": "Triciclo Infanti Azul con Capota y Barral",
     "category": "rodados",
-    "costPrice": 165000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -3330,13 +3333,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Capota plegable y apoya pies",
       "Manija direccional"
-    ]
+    ],
+    "price": 214500
   },
   {
     "id": "obed-img-20261228-wa0107",
     "title": "Balanza Comercial Digital Parana PA-110 hasta 40kg",
     "category": "tecnologia",
-    "costPrice": 32500,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -3354,13 +3357,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Capacidad máxima 40 kg",
       "Batería recargable y visor doble"
-    ]
+    ],
+    "price": 42300
   },
   {
     "id": "obed-img-20261228-wa0108",
     "title": "Mixer Hand Blender RAF R789",
     "category": "bazar",
-    "costPrice": 15500,
     "installments": 3,
     "freeShipping": false,
     "full": false,
@@ -3378,13 +3381,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Batidora de inmersión",
       "Fácil limpieza"
-    ]
+    ],
+    "price": 20200
   },
   {
     "id": "obed-img-20261228-wa0109",
     "title": "Licuadora Eléctrica ProHome KA-2020 1.5L",
     "category": "bazar",
-    "costPrice": 24500,
     "installments": 6,
     "freeShipping": false,
     "full": false,
@@ -3402,13 +3405,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "Jarra 1500ml",
       "5 velocidades + pulso"
-    ]
+    ],
+    "price": 31900
   },
   {
     "id": "obed-img-20261228-wa0112",
     "title": "Ventilador Industrial de Pie y Pared 3 Paletas Eifel",
     "category": "hogar",
-    "costPrice": 139000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -3426,13 +3429,13 @@ const RAW_PRODUCTS = [
     "specs": [
       "3 paletas metálicas",
       "Uso de pie o pared"
-    ]
+    ],
+    "price": 180700
   },
   {
     "id": "obed-img-20261228-wa0113",
     "title": "Aspiradora Tambor Acero Inoxidable Lüsqtoff",
     "category": "herramientas",
-    "costPrice": 92000,
     "installments": 6,
     "freeShipping": true,
     "full": true,
@@ -3450,16 +3453,22 @@ const RAW_PRODUCTS = [
     "specs": [
       "Tanque acero inoxidable",
       "Con ruedas y manguera"
-    ]
+    ],
+    "price": 119600
   }
 ];
 
-export const PRODUCTS = RAW_PRODUCTS.map((item) => {
-  const price = applyProfitMargin(item.costPrice);
-  const originalPrice = Math.round((price * 1.15) / 100) * 100;
-  return {
-    ...item,
-    price,
-    originalPrice,
-  };
-});
+const SHIPPING_DESCRIPTION_PATTERN =
+  /(?:Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco\.|Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores\.)/;
+const PAYMENT_DESCRIPTION_PATTERN =
+  /(?:Podés pagarlo en hasta \d+ cuotas sin interés, efectivo o transferencia\.|Podés pagar en efectivo o transferencia\.)/;
+
+export const PRODUCTS = RAW_PRODUCTS.map((item) => ({
+  ...item,
+  installments: getInstallments(item.price),
+  freeShipping: hasFreeShipping(item.price),
+  description: item.description
+    .replace(SHIPPING_DESCRIPTION_PATTERN, getProductShippingDescription(item))
+    .replace(PAYMENT_DESCRIPTION_PATTERN, getProductPaymentDescription(item)),
+  originalPrice: Math.round((item.price * 1.15) / 100) * 100,
+}));

@@ -13,7 +13,9 @@ export default function ProductCard({ product, onOpenProduct, onAddToCart }) {
         )
       : 0;
 
-  const installmentValue = product.price / product.installments;
+  const installmentValue = product.installments
+    ? product.price / product.installments
+    : 0;
 
   const handleDirectWhatsApp = (e) => {
     e.stopPropagation();
@@ -62,9 +64,11 @@ export default function ProductCard({ product, onOpenProduct, onAddToCart }) {
           )}
         </div>
 
-        <div className="ml-card-installments">
-          {product.installments}x {formatARS(installmentValue)} sin interés
-        </div>
+        {product.installments > 1 && (
+          <div className="ml-card-installments">
+            {product.installments}x {formatARS(installmentValue)} sin interés
+          </div>
+        )}
 
         {product.freeShipping && (
           <div className="ml-card-shipping">

@@ -1,3 +1,5 @@
+import { getShippingLabel } from './shipping.js';
+
 export const STORE_CONFIG = {
   name: 'TiendaLibre',
   tagline: 'Comprá fácil y pedí directo por WhatsApp',
@@ -5,14 +7,7 @@ export const STORE_CONFIG = {
   whatsappDisplay: '3624682470',
   location: 'Resistencia, Chaco',
   currencySymbol: '$',
-  // Porcentaje de ganancia aplicado sobre el precio de costo del catálogo
-  profitMarginPercent: 30,
 };
-
-export function applyProfitMargin(costPrice) {
-  const withMargin = costPrice * (1 + STORE_CONFIG.profitMarginPercent / 100);
-  return Math.round(withMargin / 100) * 100;
-}
 
 export function formatARS(value) {
   return `${STORE_CONFIG.currencySymbol} ${Math.round(value).toLocaleString('es-AR')}`;
@@ -32,6 +27,7 @@ export function buildSingleProductMessage(product, quantity = 1) {
     `• *Cantidad:* ${quantity}`,
     `• *Precio unitario:* ${formatARS(product.price)}`,
     `• *Total:* ${formatARS(total)}`,
+    `• *Envío:* ${getShippingLabel(total)}`,
     '',
     '¿Me confirmás disponibilidad y cómo coordinamos la entrega?',
   ].join('\n');
@@ -49,6 +45,7 @@ export function buildCartMessage(items, customer) {
     ),
     '',
     `*Total a pagar:* ${formatARS(total)}`,
+    `*Envío:* ${getShippingLabel(total)}`,
   ];
 
   if (customer?.name || customer?.address || customer?.payment || customer?.notes) {

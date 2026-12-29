@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { STORE_CONFIG, formatARS } from '../src/config/store.js';
+import { FREE_SHIPPING_THRESHOLD } from '../src/config/shipping.js';
+import { getInstallments } from '../src/config/installments.js';
 import { CATEGORIES, PRODUCTS } from '../src/data/products.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -160,9 +162,15 @@ for (const product of PRODUCTS) {
   const canonical = `${BASE_URL}/producto/${product.id}`;
   const catLabel = categoryLabelMap.get(product.category) || 'Catálogo';
   const title = `${product.title} | ${STORE_CONFIG.name}`;
+  const paymentSummary =
+    getInstallments(product.price) > 1
+      ? 'Pedí por WhatsApp en 3 cuotas sin interés.'
+      : 'Pedí por WhatsApp.';
   const rawMetaDesc = `${product.title} — ${formatARS(product.price)}. ${
-    product.freeShipping ? 'Envío gratis' : 'Retiro o envío a coordinar'
-  } en ${STORE_CONFIG.location}. Pedí por WhatsApp en hasta ${product.installments} cuotas sin interés.`;
+    product.freeShipping
+      ? 'Envío gratis'
+      : `Envío gratis en compras superiores a ${formatARS(FREE_SHIPPING_THRESHOLD)}`
+  } en ${STORE_CONFIG.location}. ${paymentSummary}`;
   const description =
     rawMetaDesc.length > 160 ? `${rawMetaDesc.slice(0, 157)}...` : rawMetaDesc;
   const imageUrl = product.image.startsWith('http')
