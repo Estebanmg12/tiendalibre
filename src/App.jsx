@@ -15,14 +15,86 @@ import { CATEGORIES, PRODUCTS } from './data/products';
 
 const CART_STORAGE_KEY = 'tiendalibre_cart_v1';
 
+function getInitialRoute() {
+  if (typeof window === 'undefined') {
+    return { category: 'todas', product: null };
+  }
+  const path = window.location.pathname.replace(/\/+$/, '') || '/';
+  if (path.startsWith('/categoria/')) {
+    const catId = decodeURIComponent(path.slice('/categoria/'.length));
+    if (CATEGORIES.some((c) => c.id === catId)) {
+      return { category: catId, product: null };
+    }
+  }
+  if (path.startsWith('/producto/')) {
+    const prodId = decodeURIComponent(path.slice('/producto/'.length));
+    const found = PRODUCTS.find((p) => p.id === prodId);
+    if (found) {
+      return { category: found.category || 'todas', product: found };
+    }
+  }
+  return { category: 'todas', product: null };
+}
+
 export default function App() {
+  const initialRoute = useMemo(() => getInitialRoute(), []);
   const [searchQuery, setSearchQuery] = useState('');
-  const [selectedCategory, setSelectedCategory] = useState('todas');
+  const [selectedCategory, setSelectedCategory] = useState(initialRoute.category);
   const [onlyFreeShipping, setOnlyFreeShipping] = useState(false);
   const [sortBy, setSortBy] = useState('featured');
-  const [activeProduct, setActiveProduct] = useState(null);
+  const [activeProduct, setActiveProduct] = useState(initialRoute.product);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [toast, setToast] = useState('');
+
+  useEffect(() => {
+    const onPopState = () => {
+      const route = getInitialRoute();
+      setSelectedCategory(route.category);
+      setActiveProduct(route.product);
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
+  const navigateCategory = (catId) => {
+    setSelectedCategory(catId);
+    setActiveProduct(null);
+    const targetUrl = catId === 'todas' ? '/' : `/categoria/${catId}`;
+    if (window.location.pathname !== targetUrl) {
+      window.history.pushState({}, '', targetUrl);
+    }
+  };
+
+  const openProduct = (product) => {
+    setActiveProduct(product);
+    const targetUrl = `/producto/${product.id}`;
+    if (window.location.pathname !== targetUrl) {
+      window.history.pushState({}, '', targetUrl);
+    }
+  };
+
+  const closeProduct = () => {
+    setActiveProduct(null);
+    const targetUrl =
+      selectedCategory === 'todas' ? '/' : `/categoria/${selectedCategory}`;
+    if (window.location.pathname !== targetUrl) {
+      window.history.pushState({}, '', targetUrl);
+    }
+  };
+
+  useEffect(() => {
+    if (activeProduct) {
+      document.title = `${activeProduct.title} | ${STORE_CONFIG.name}`;
+      return;
+    }
+    if (selectedCategory !== 'todas') {
+      const label =
+        CATEGORIES.find((c) => c.id === selectedCategory)?.label || 'Catálogo';
+      document.title = `${label} — ${STORE_CONFIG.name} | ${STORE_CONFIG.location}`;
+      return;
+    }
+    document.title = `${STORE_CONFIG.name} — Catálogo en ${STORE_CONFIG.location} | Pedí por WhatsApp`;
+  }, [activeProduct, selectedCategory]);
 
   const [cart, setCart] = useState(() => {
     try {
@@ -127,7 +199,7 @@ export default function App() {
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         selectedCategory={selectedCategory}
-        onSelectCategory={setSelectedCategory}
+        onSelectCategory={navigateCategory}
         cartCount={cartCount}
         onOpenCart={() => setIsCartOpen(true)}
       />
@@ -167,7 +239,7 @@ export default function App() {
 
             <div
               className="ml-hero-highlight"
-              onClick={() => setActiveProduct(featuredDeal)}
+              onClick={() => openProduct(featuredDeal)}
               style={{ cursor: 'pointer' }}
             >
               <div
@@ -320,7 +392,7 @@ export default function App() {
               className="btn-primary"
               onClick={() => {
                 setSearchQuery('');
-                setSelectedCategory('todas');
+                navigateCategory('todas');
                 setOnlyFreeShipping(false);
               }}
             >
@@ -333,7 +405,7 @@ export default function App() {
               <ProductCard
                 key={product.id}
                 product={product}
-                onOpenProduct={setActiveProduct}
+                onOpenProduct={openProduct}
                 onAddToCart={handleAddToCart}
               />
             ))}
@@ -376,7 +448,7 @@ export default function App() {
       {activeProduct && (
         <ProductModal
           product={activeProduct}
-          onClose={() => setActiveProduct(null)}
+          onClose={closeProduct}
           onAddToCart={handleAddToCart}
         />
       )}

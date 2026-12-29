@@ -1,4 +1,4 @@
-import { applyProfitMargin } from '../config/store';
+import { applyProfitMargin } from '../config/store.js';
 
 export const CATEGORIES = [
   { id: 'todas', label: 'Todas' },
@@ -30,16 +30,16 @@ const RAW_PRODUCTS = [
     "badge": "REINGRESO",
     "condition": "Nuevo",
     "stock": 10,
-    "image": "/products/IMG-20261224-WA0005.jpg",
+    "image": "/products/manteles-antimanchas-colores-lisos.webp",
     "images": [
-      "/products/IMG-20261224-WA0005.jpg",
-      "/products/IMG-20261224-WA0007.jpg",
-      "/products/IMG-20261224-WA0009.jpg",
-      "/products/IMG-20261224-WA0006.jpg",
-      "/products/IMG-20261224-WA0008.jpg",
-      "/products/IMG-20261224-WA0010.jpg"
+      "/products/manteles-antimanchas-colores-lisos.webp",
+      "/products/manteles-antimanchas-colores-lisos-2.webp",
+      "/products/manteles-antimanchas-colores-lisos-3.webp",
+      "/products/manteles-antimanchas-colores-lisos-4.webp",
+      "/products/manteles-antimanchas-colores-lisos-5.webp",
+      "/products/manteles-antimanchas-colores-lisos-6.webp"
     ],
-    "description": "Manteles Antimanchas Colores Lisos. Características: 3MTROS.",
+    "description": "Manteles Antimanchas Colores Lisos — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 3mtros. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "3MTROS"
     ]
@@ -58,11 +58,11 @@ const RAW_PRODUCTS = [
     "badge": "ÚLTIMAS UNIDADES",
     "condition": "Nuevo",
     "stock": 13,
-    "image": "/products/IMG-20261224-WA0011.jpg",
+    "image": "/products/conservadora-22-litros.webp",
     "images": [
-      "/products/IMG-20261224-WA0011.jpg"
+      "/products/conservadora-22-litros.webp"
     ],
-    "description": "Conservadora (22 Litros). Características: 22 LITROS.",
+    "description": "Conservadora (22 Litros) — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: 22 litros. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "22 LITROS"
     ]
@@ -81,11 +81,11 @@ const RAW_PRODUCTS = [
     "badge": null,
     "condition": "Nuevo",
     "stock": 16,
-    "image": "/products/IMG-20261224-WA0012.jpg",
+    "image": "/products/set-de-cubiertos-x-24-pcs.webp",
     "images": [
-      "/products/IMG-20261224-WA0012.jpg"
+      "/products/set-de-cubiertos-x-24-pcs.webp"
     ],
-    "description": "Set De Cubiertos X 24 Pcs. Características: 6 CUCHILLO, 6 TENEDOR, 6 CUCHARAS, 6 CUCHARITAS.",
+    "description": "Set De Cubiertos X 24 Pcs — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 6 cuchillo, 6 tenedor, 6 cucharas, 6 cucharitas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "6 CUCHILLO",
       "6 TENEDOR",
@@ -107,11 +107,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 19,
-    "image": "/products/IMG-20261224-WA0014.jpg",
+    "image": "/products/set-de-cubiertos-tramontina-x-24pcs.webp",
     "images": [
-      "/products/IMG-20261224-WA0014.jpg"
+      "/products/set-de-cubiertos-tramontina-x-24pcs.webp"
     ],
-    "description": "Set De Cubiertos Tramontina X. 24pcs. Características: 6 CUCHILLOS, 6 TENEDOR, 6 CUCHARAS, 6 CUCHARITAS.",
+    "description": "Set De Cubiertos Tramontina X. 24pcs — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 6 cuchillos, 6 tenedor, 6 cucharas, 6 cucharitas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "6 CUCHILLOS",
       "6 TENEDOR",
@@ -133,11 +133,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 22,
-    "image": "/products/IMG-20261224-WA0015.jpg",
+    "image": "/products/conservadora-28-litro.webp",
     "images": [
-      "/products/IMG-20261224-WA0015.jpg"
+      "/products/conservadora-28-litro.webp"
     ],
-    "description": "Conservadora 28 Litro — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Conservadora 28 Litro — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -154,11 +154,11 @@ const RAW_PRODUCTS = [
     "badge": "REINGRESO",
     "condition": "Nuevo",
     "stock": 25,
-    "image": "/products/IMG-20261224-WA0016.jpg",
+    "image": "/products/copas-labradas-x-6.webp",
     "images": [
-      "/products/IMG-20261224-WA0016.jpg"
+      "/products/copas-labradas-x-6.webp"
     ],
-    "description": "Copas Labradas X 6 — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Copas Labradas X 6 — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -175,11 +175,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 28,
-    "image": "/products/IMG-20261224-WA0018.jpg",
+    "image": "/products/platos-de-porcelana-24cm-playos.webp",
     "images": [
-      "/products/IMG-20261224-WA0018.jpg"
+      "/products/platos-de-porcelana-24cm-playos.webp"
     ],
-    "description": "Platos De Porcelana (24cm · Playos). Características: 24CM, PLAYOS.",
+    "description": "Platos De Porcelana (24cm · Playos) — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 24cm, Playos. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "24CM",
       "PLAYOS"
@@ -199,11 +199,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 11,
-    "image": "/products/IMG-20261224-WA0017.jpg",
+    "image": "/products/platos-de-porcelana-hondos-24cm.webp",
     "images": [
-      "/products/IMG-20261224-WA0017.jpg"
+      "/products/platos-de-porcelana-hondos-24cm.webp"
     ],
-    "description": "Platos De Porcelana (hondos · 24cm). Características: HONDOS, 24CM.",
+    "description": "Platos De Porcelana (hondos · 24cm) — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Hondos, 24cm. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "HONDOS",
       "24CM"
@@ -223,11 +223,11 @@ const RAW_PRODUCTS = [
     "badge": null,
     "condition": "Nuevo",
     "stock": 14,
-    "image": "/products/IMG-20261224-WA0019.jpg",
+    "image": "/products/platos-porcelana-blanco-liso-playos.webp",
     "images": [
-      "/products/IMG-20261224-WA0019.jpg"
+      "/products/platos-porcelana-blanco-liso-playos.webp"
     ],
-    "description": "Platos Porcelana (blanco Liso · Playos). Características: BLANCO LISO, PLAYOS, 24CM.",
+    "description": "Platos Porcelana (blanco Liso · Playos) — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Blanco liso, Playos, 24cm. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "BLANCO LISO",
       "PLAYOS",
@@ -248,11 +248,11 @@ const RAW_PRODUCTS = [
     "badge": "ÚLTIMAS UNIDADES",
     "condition": "Nuevo",
     "stock": 17,
-    "image": "/products/IMG-20261224-WA0020.jpg",
+    "image": "/products/platos-de-porcelana-playos-x-6-unidades.webp",
     "images": [
-      "/products/IMG-20261224-WA0020.jpg"
+      "/products/platos-de-porcelana-playos-x-6-unidades.webp"
     ],
-    "description": "Platos De Porcelana Playos X 6 Unidades — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Platos De Porcelana Playos X 6 Unidades — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -269,14 +269,14 @@ const RAW_PRODUCTS = [
     "badge": "REINGRESO",
     "condition": "Nuevo",
     "stock": 20,
-    "image": "/products/IMG-20261224-WA0022.jpg",
+    "image": "/products/copas-x-6-vidrio.webp",
     "images": [
-      "/products/IMG-20261224-WA0022.jpg",
-      "/products/IMG-20261224-WA0023.jpg",
-      "/products/IMG-20261224-WA0024.jpg",
-      "/products/IMG-20261224-WA0025.jpg"
+      "/products/copas-x-6-vidrio.webp",
+      "/products/copas-x-6-vidrio-2.webp",
+      "/products/copas-x-6-vidrio-3.webp",
+      "/products/copas-x-6-vidrio-4.webp"
     ],
-    "description": "Copas X 6 (vidrio). Características: VIDRIO.",
+    "description": "Copas X 6 (vidrio) — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Vidrio. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "VIDRIO"
     ]
@@ -295,11 +295,11 @@ const RAW_PRODUCTS = [
     "badge": "OFERTA",
     "condition": "Nuevo",
     "stock": 23,
-    "image": "/products/IMG-20261224-WA0026.jpg",
+    "image": "/products/platos-playos-10-unidades-27cm.webp",
     "images": [
-      "/products/IMG-20261224-WA0026.jpg"
+      "/products/platos-playos-10-unidades-27cm.webp"
     ],
-    "description": "Platos Playos 10 Unidades 27cm — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Platos Playos 10 Unidades 27cm — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -316,11 +316,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 26,
-    "image": "/products/IMG-20261224-WA0029.jpg",
+    "image": "/products/bateria-recargable.webp",
     "images": [
-      "/products/IMG-20261224-WA0029.jpg"
+      "/products/bateria-recargable.webp"
     ],
-    "description": "Bateria Recargable — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Bateria Recargable — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -337,11 +337,11 @@ const RAW_PRODUCTS = [
     "badge": "OFERTA",
     "condition": "Nuevo",
     "stock": 29,
-    "image": "/products/IMG-20261224-WA0030.jpg",
+    "image": "/products/set-de-cubiertos-x-30-pcs.webp",
     "images": [
-      "/products/IMG-20261224-WA0030.jpg"
+      "/products/set-de-cubiertos-x-30-pcs.webp"
     ],
-    "description": "Set De Cubiertos X 30 Pcs. Características: 6 CUCHILLOS, 6 TENEDOR, 6 CUCHARAS, 6 TENEDOR POSTRE, 6 CUCHARAS POSTRE.",
+    "description": "Set De Cubiertos X 30 Pcs — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 6 cuchillos, 6 tenedor, 6 cucharas, 6 tenedor postre, 6 cucharas postre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "6 CUCHILLOS",
       "6 TENEDOR",
@@ -364,11 +364,11 @@ const RAW_PRODUCTS = [
     "badge": "ÚLTIMAS UNIDADES",
     "condition": "Nuevo",
     "stock": 12,
-    "image": "/products/IMG-20261224-WA0031.jpg",
+    "image": "/products/vasos-choperos.webp",
     "images": [
-      "/products/IMG-20261224-WA0031.jpg"
+      "/products/vasos-choperos.webp"
     ],
-    "description": "Vasos Choperos — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Vasos Choperos — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -385,11 +385,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 15,
-    "image": "/products/IMG-20261224-WA0032.jpg",
+    "image": "/products/foco-led-panel-solar-bateria-recargable.webp",
     "images": [
-      "/products/IMG-20261224-WA0032.jpg"
+      "/products/foco-led-panel-solar-bateria-recargable.webp"
     ],
-    "description": "Foco Led (panel Solar · Bateria Recargable). Características: PANEL SOLAR, BATERIA RECARGABLE, ENTRADA USB.",
+    "description": "Foco Led (panel Solar · Bateria Recargable) — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Panel solar, Bateria recargable, Entrada usb. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "PANEL SOLAR",
       "BATERIA RECARGABLE",
@@ -410,11 +410,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 18,
-    "image": "/products/IMG-20261224-WA0033.jpg",
+    "image": "/products/botella-de-agua-termica-doble-pico.webp",
     "images": [
-      "/products/IMG-20261224-WA0033.jpg"
+      "/products/botella-de-agua-termica-doble-pico.webp"
     ],
-    "description": "Botella De Agua (termica · Doble Pico). Características: TERMICA, DOBLE PICO, 1lt.",
+    "description": "Botella De Agua (termica · Doble Pico) — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: Termica, Doble pico, 1lt. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "TERMICA",
       "DOBLE PICO",
@@ -435,12 +435,12 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 21,
-    "image": "/products/IMG-20261224-WA0059.jpg",
+    "image": "/products/vasitos-para-tere-vidrio.webp",
     "images": [
-      "/products/IMG-20261224-WA0059.jpg",
-      "/products/IMG-20261224-WA0060.jpg"
+      "/products/vasitos-para-tere-vidrio.webp",
+      "/products/vasitos-para-tere-vidrio-2.webp"
     ],
-    "description": "Vasitos Para Tere Vidrio — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Vasitos Para Tere Vidrio — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -457,11 +457,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 24,
-    "image": "/products/IMG-20261224-WA0061.jpg",
+    "image": "/products/fibras-dible-punta-48-pcs.webp",
     "images": [
-      "/products/IMG-20261224-WA0061.jpg"
+      "/products/fibras-dible-punta-48-pcs.webp"
     ],
-    "description": "Fibras Dible Punta (48 Pcs). Características: 48 Pcs.",
+    "description": "Fibras Dible Punta (48 Pcs) — Producto nuevo de nuestra sección Librería en TiendaLibre. Características destacadas: 48 Pcs. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "48 Pcs"
     ]
@@ -480,11 +480,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 27,
-    "image": "/products/IMG-20261224-WA0062.jpg",
+    "image": "/products/vasos-cerveceros-termico-473ml.webp",
     "images": [
-      "/products/IMG-20261224-WA0062.jpg"
+      "/products/vasos-cerveceros-termico-473ml.webp"
     ],
-    "description": "Vasos Cerveceros (termico · 473ml). Características: TERMICO, 473ML.",
+    "description": "Vasos Cerveceros (termico · 473ml) — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: Termico, 473ml. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "TERMICO",
       "473ML"
@@ -504,11 +504,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 10,
-    "image": "/products/IMG-20261224-WA0063.jpg",
+    "image": "/products/set-de-taper-x-4-unidades.webp",
     "images": [
-      "/products/IMG-20261224-WA0063.jpg"
+      "/products/set-de-taper-x-4-unidades.webp"
     ],
-    "description": "Set De Taper X. 4 Unidades — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Set De Taper X. 4 Unidades — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -525,12 +525,12 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 13,
-    "image": "/products/IMG-20261226-WA0029.jpg",
+    "image": "/products/hoppy-900ml-estampados-floreados.webp",
     "images": [
-      "/products/IMG-20261226-WA0029.jpg",
-      "/products/IMG-20261226-WA0030.jpg"
+      "/products/hoppy-900ml-estampados-floreados.webp",
+      "/products/hoppy-900ml-estampados-floreados-2.webp"
     ],
-    "description": "Hoppy (900ml · Estampados Floreados). Características: 900ml, ESTAMPADOS FLOREADOS, TERMICO.",
+    "description": "Hoppy (900ml · Estampados Floreados) — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: 900ml, Estampados floreados, Termico. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "900ml",
       "ESTAMPADOS FLOREADOS",
@@ -551,11 +551,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 16,
-    "image": "/products/IMG-20261226-WA0031.jpg",
+    "image": "/products/galon-vaso-bombilla.webp",
     "images": [
-      "/products/IMG-20261226-WA0031.jpg"
+      "/products/galon-vaso-bombilla.webp"
     ],
-    "description": "Galon + Vaso + Bombilla. Características: 1,900ml.",
+    "description": "Galon + Vaso + Bombilla — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: 1,900ml. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "1,900ml"
     ]
@@ -574,11 +574,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 19,
-    "image": "/products/IMG-20261226-WA0032.jpg",
+    "image": "/products/ventilador-de-techo-3-paletas.webp",
     "images": [
-      "/products/IMG-20261226-WA0032.jpg"
+      "/products/ventilador-de-techo-3-paletas.webp"
     ],
-    "description": "Ventilador De Techo 3 Paletas — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Ventilador De Techo 3 Paletas — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -595,14 +595,14 @@ const RAW_PRODUCTS = [
     "badge": "OFERTA",
     "condition": "Nuevo",
     "stock": 22,
-    "image": "/products/IMG-20261226-WA0051.jpg",
+    "image": "/products/platos-discontinuos-x-5-unidades.webp",
     "images": [
-      "/products/IMG-20261226-WA0051.jpg",
-      "/products/IMG-20261226-WA0052.jpg",
-      "/products/IMG-20261226-WA0053.jpg",
-      "/products/IMG-20261226-WA0054.jpg"
+      "/products/platos-discontinuos-x-5-unidades.webp",
+      "/products/platos-discontinuos-x-5-unidades-2.webp",
+      "/products/platos-discontinuos-x-5-unidades-3.webp",
+      "/products/platos-discontinuos-x-5-unidades-4.webp"
     ],
-    "description": "Platos Discontinuos X (5 Unidades ▫️). Características: 5 UNIDADES ▫️.",
+    "description": "Platos Discontinuos X (5 Unidades ▫️) — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 5 unidades ▫️. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "5 UNIDADES ▫️"
     ]
@@ -621,12 +621,12 @@ const RAW_PRODUCTS = [
     "badge": "OFERTA",
     "condition": "Nuevo",
     "stock": 25,
-    "image": "/products/IMG-20261226-WA0055.jpg",
+    "image": "/products/platos-cuadrado-por-unidades.webp",
     "images": [
-      "/products/IMG-20261226-WA0055.jpg",
-      "/products/IMG-20261226-WA0056.jpg"
+      "/products/platos-cuadrado-por-unidades.webp",
+      "/products/platos-cuadrado-por-unidades-2.webp"
     ],
-    "description": "Platos Cuadrado Por Unidades — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Platos Cuadrado Por Unidades — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -643,11 +643,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 28,
-    "image": "/products/IMG-20261226-WA0057.jpg",
+    "image": "/products/humidificador.webp",
     "images": [
-      "/products/IMG-20261226-WA0057.jpg"
+      "/products/humidificador.webp"
     ],
-    "description": "Humidificador — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Humidificador — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -664,12 +664,12 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 11,
-    "image": "/products/IMG-20261226-WA0058.jpg",
+    "image": "/products/galon-vaso-bombilla-2.webp",
     "images": [
-      "/products/IMG-20261226-WA0058.jpg",
-      "/products/IMG-20261226-WA0059.jpg"
+      "/products/galon-vaso-bombilla-2.webp",
+      "/products/galon-vaso-bombilla-3.webp"
     ],
-    "description": "Galon + Vaso+ Bombilla. Características: 1,5Lt.",
+    "description": "Galon + Vaso+ Bombilla — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: 1,5Lt. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "1,5Lt"
     ]
@@ -688,11 +688,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 14,
-    "image": "/products/IMG-20261226-WA0060.jpg",
+    "image": "/products/vasos-x-6-unidades.webp",
     "images": [
-      "/products/IMG-20261226-WA0060.jpg"
+      "/products/vasos-x-6-unidades.webp"
     ],
-    "description": "Vasos X 6 Unidades. Características: VIDRIO.",
+    "description": "Vasos X 6 Unidades — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: Vidrio. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "VIDRIO"
     ]
@@ -711,11 +711,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 17,
-    "image": "/products/IMG-20261226-WA0061.jpg",
+    "image": "/products/taper-porcelana-x-3.webp",
     "images": [
-      "/products/IMG-20261226-WA0061.jpg"
+      "/products/taper-porcelana-x-3.webp"
     ],
-    "description": "Taper Porcelana X 3 — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Taper Porcelana X 3 — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -732,11 +732,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 20,
-    "image": "/products/IMG-20261226-WA0062.jpg",
+    "image": "/products/escurridor-de-platos-2-niveles-aceroinoxidable.webp",
     "images": [
-      "/products/IMG-20261226-WA0062.jpg"
+      "/products/escurridor-de-platos-2-niveles-aceroinoxidable.webp"
     ],
-    "description": "Escurridor De Platos (2 Niveles · Aceroinoxidable). Características: 2 NIVELES, ACEROINOXIDABLE.",
+    "description": "Escurridor De Platos (2 Niveles · Aceroinoxidable) — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 2 niveles, Aceroinoxidable. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "2 NIVELES",
       "ACEROINOXIDABLE"
@@ -756,11 +756,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 23,
-    "image": "/products/IMG-20261226-WA0092.jpg",
+    "image": "/products/sillitas-plegable-25cm-alto-hasta-80kl.webp",
     "images": [
-      "/products/IMG-20261226-WA0092.jpg"
+      "/products/sillitas-plegable-25cm-alto-hasta-80kl.webp"
     ],
-    "description": "Sillitas Plegable (25cm Alto. · Hasta 80kl). Características: 25CM alto., HASTA 80KL.",
+    "description": "Sillitas Plegable (25cm Alto. · Hasta 80kl) — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 25CM alto., Hasta 80kl. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "25CM alto.",
       "HASTA 80KL"
@@ -780,11 +780,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 26,
-    "image": "/products/IMG-20261226-WA0093.jpg",
+    "image": "/products/veladores-led.webp",
     "images": [
-      "/products/IMG-20261226-WA0093.jpg"
+      "/products/veladores-led.webp"
     ],
-    "description": "Veladores Led — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Veladores Led — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -801,11 +801,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 29,
-    "image": "/products/IMG-20261228-WA0007.jpg",
+    "image": "/products/compresor-portatil.webp",
     "images": [
-      "/products/IMG-20261228-WA0007.jpg"
+      "/products/compresor-portatil.webp"
     ],
-    "description": "Compresor Portátil — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Compresor Portátil — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -822,11 +822,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 12,
-    "image": "/products/IMG-20261228-WA0008.jpg",
+    "image": "/products/saca-pelusas.webp",
     "images": [
-      "/products/IMG-20261228-WA0008.jpg"
+      "/products/saca-pelusas.webp"
     ],
-    "description": "Saca Pelusas — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Saca Pelusas — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -843,12 +843,12 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 15,
-    "image": "/products/IMG-20261228-WA0009.jpg",
+    "image": "/products/nebulizador-portatil-2-mascarilla-1-pipeta.webp",
     "images": [
-      "/products/IMG-20261228-WA0009.jpg",
-      "/products/IMG-20261228-WA0010.jpg"
+      "/products/nebulizador-portatil-2-mascarilla-1-pipeta.webp",
+      "/products/nebulizador-portatil-2-mascarilla-1-pipeta-2.webp"
     ],
-    "description": "Nebulizador Portatil (2 Mascarilla · 1 Pipeta). Características: 2 MASCARILLA, 1 PIPETA.",
+    "description": "Nebulizador Portatil (2 Mascarilla · 1 Pipeta) — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: 2 mascarilla, 1 pipeta. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "2 MASCARILLA",
       "1 PIPETA"
@@ -868,11 +868,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 18,
-    "image": "/products/IMG-20261228-WA0011.jpg",
+    "image": "/products/pileta-1500lt-1-89cm-x-1-89cm-x-42-cm.webp",
     "images": [
-      "/products/IMG-20261228-WA0011.jpg"
+      "/products/pileta-1500lt-1-89cm-x-1-89cm-x-42-cm.webp"
     ],
-    "description": "Pileta (1500lt · 1,89cm X 1,89cm X 42 Cm). Características: 1500lt, 1,89cm X 1,89cm x 42 cm.",
+    "description": "Pileta (1500lt · 1,89cm X 1,89cm X 42 Cm) — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 1500lt, 1,89cm X 1,89cm x 42 cm. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "1500lt",
       "1,89cm X 1,89cm x 42 cm"
@@ -892,11 +892,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 21,
-    "image": "/products/IMG-20261228-WA0012.jpg",
+    "image": "/products/parlante-usb-bateria-recargable.webp",
     "images": [
-      "/products/IMG-20261228-WA0012.jpg"
+      "/products/parlante-usb-bateria-recargable.webp"
     ],
-    "description": "Parlante (usb · Bateria Recargable). Características: USB, BATERIA RECARGABLE.",
+    "description": "Parlante (usb · Bateria Recargable) — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Usb, Bateria recargable. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "USB",
       "BATERIA RECARGABLE"
@@ -916,11 +916,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 24,
-    "image": "/products/IMG-20261228-WA0013.jpg",
+    "image": "/products/parlante-bateria-recargable-usb.webp",
     "images": [
-      "/products/IMG-20261228-WA0013.jpg"
+      "/products/parlante-bateria-recargable-usb.webp"
     ],
-    "description": "Parlante (bateria Recargable · Usb). Características: BATERIA RECARGABLE, USB, FM, LUCES.",
+    "description": "Parlante (bateria Recargable · Usb) — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Bateria recargable, Usb, Fm, Luces. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "BATERIA RECARGABLE",
       "USB",
@@ -942,11 +942,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 27,
-    "image": "/products/IMG-20261228-WA0014.jpg",
+    "image": "/products/parlante-luo-bateria-recargable-porta-celular.webp",
     "images": [
-      "/products/IMG-20261228-WA0014.jpg"
+      "/products/parlante-luo-bateria-recargable-porta-celular.webp"
     ],
-    "description": "Parlante Luo (bateria Recargable · Porta Celular). Características: BATERIA RECARGABLE, PORTA CELULAR.",
+    "description": "Parlante Luo (bateria Recargable · Porta Celular) — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Bateria recargable, Porta celular. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "BATERIA RECARGABLE",
       "PORTA CELULAR"
@@ -966,11 +966,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 10,
-    "image": "/products/IMG-20261228-WA0015.jpg",
+    "image": "/products/parlante-luo.webp",
     "images": [
-      "/products/IMG-20261228-WA0015.jpg"
+      "/products/parlante-luo.webp"
     ],
-    "description": "Parlante Luo — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Parlante Luo — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -987,11 +987,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 13,
-    "image": "/products/IMG-20261228-WA0016.jpg",
+    "image": "/products/parlante-luo-38cm.webp",
     "images": [
-      "/products/IMG-20261228-WA0016.jpg"
+      "/products/parlante-luo-38cm.webp"
     ],
-    "description": "Parlante Luo (38cm). Características: 38Cm.",
+    "description": "Parlante Luo (38cm) — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: 38Cm. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "38Cm"
     ]
@@ -1010,11 +1010,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 16,
-    "image": "/products/IMG-20261228-WA0018.jpg",
+    "image": "/products/vasos-quencher-1-2lt-pico-de-plastico.webp",
     "images": [
-      "/products/IMG-20261228-WA0018.jpg"
+      "/products/vasos-quencher-1-2lt-pico-de-plastico.webp"
     ],
-    "description": "Vasos Quencher (1,2lt · Pico De Plastico). Características: 1,2lt, PICO DE PLASTICO.",
+    "description": "Vasos Quencher (1,2lt · Pico De Plastico) — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: 1,2lt, Pico de plastico. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "1,2lt",
       "PICO DE PLASTICO"
@@ -1034,11 +1034,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 19,
-    "image": "/products/IMG-20261228-WA0019.jpg",
+    "image": "/products/ventilador-5-paletas.webp",
     "images": [
-      "/products/IMG-20261228-WA0019.jpg"
+      "/products/ventilador-5-paletas.webp"
     ],
-    "description": "Ventilador (5 Paletas). Características: 5 PALETAS.",
+    "description": "Ventilador (5 Paletas) — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 5 paletas. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "5 PALETAS"
     ]
@@ -1057,11 +1057,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 22,
-    "image": "/products/IMG-20261228-WA0027.jpg",
+    "image": "/products/botella-de-agua-aceroinoxidable-termico.webp",
     "images": [
-      "/products/IMG-20261228-WA0027.jpg"
+      "/products/botella-de-agua-aceroinoxidable-termico.webp"
     ],
-    "description": "Botella De Agua (aceroinoxidable · Termico). Características: ACEROINOXIDABLE, TERMICO.",
+    "description": "Botella De Agua (aceroinoxidable · Termico) — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: Aceroinoxidable, Termico. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "ACEROINOXIDABLE",
       "TERMICO"
@@ -1081,17 +1081,17 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 25,
-    "image": "/products/IMG-20261228-WA0114.jpg",
+    "image": "/products/sabanas-diseno-americano-torero-premiun-twin-1-1-2-150x2.webp",
     "images": [
-      "/products/IMG-20261228-WA0114.jpg",
-      "/products/IMG-20261228-WA0115.jpg",
-      "/products/IMG-20261228-WA0117.jpg",
-      "/products/IMG-20261228-WA0116.jpg",
-      "/products/IMG-20261228-WA0118.jpg",
-      "/products/IMG-20261228-WA0119.jpg",
-      "/products/IMG-20261228-WA0120.jpg"
+      "/products/sabanas-diseno-americano-torero-premiun-twin-1-1-2-150x2.webp",
+      "/products/sabanas-diseno-americano-torero-premiun-twin-1-1-2-150x2-2.webp",
+      "/products/sabanas-diseno-americano-torero-premiun-twin-1-1-2-150x2-3.webp",
+      "/products/sabanas-diseno-americano-torero-premiun-twin-1-1-2-150x2-4.webp",
+      "/products/sabanas-diseno-americano-torero-premiun-twin-1-1-2-150x2-5.webp",
+      "/products/sabanas-diseno-americano-torero-premiun-twin-1-1-2-150x2-6.webp",
+      "/products/sabanas-diseno-americano-torero-premiun-twin-1-1-2-150x2-7.webp"
     ],
-    "description": "Sabanas Diseño Americano Torero Premiun Twin 1 1/2 150x23cm 105x200cm 50 X 70 Cm. Características: 1 SABANA SUPERIOR, 1 SABANA AJUSTABLE, 1 FUNDA DE ALMOHADAS.",
+    "description": "Sabanas Diseño Americano Torero Premiun Twin 1 1/2 150x23cm 105x200cm 50 X 70 Cm — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 1 sabana superior, 1 sabana ajustable, 1 funda de almohadas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "1 SABANA SUPERIOR",
       "1 SABANA AJUSTABLE",
@@ -1112,17 +1112,17 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 28,
-    "image": "/products/IMG-20261228-WA0139.jpg",
+    "image": "/products/sabana-diseno-americano-torero-premiun-full-2plaza-200x-.webp",
     "images": [
-      "/products/IMG-20261228-WA0139.jpg",
-      "/products/IMG-20261228-WA0140.jpg",
-      "/products/IMG-20261228-WA0141.jpg",
-      "/products/IMG-20261228-WA0142.jpg",
-      "/products/IMG-20261228-WA0143.jpg",
-      "/products/IMG-20261228-WA0144.jpg",
-      "/products/IMG-20261228-WA0145.jpg"
+      "/products/sabana-diseno-americano-torero-premiun-full-2plaza-200x-.webp",
+      "/products/sabana-diseno-americano-torero-premiun-full-2plaza-200x--2.webp",
+      "/products/sabana-diseno-americano-torero-premiun-full-2plaza-200x--3.webp",
+      "/products/sabana-diseno-americano-torero-premiun-full-2plaza-200x--4.webp",
+      "/products/sabana-diseno-americano-torero-premiun-full-2plaza-200x--5.webp",
+      "/products/sabana-diseno-americano-torero-premiun-full-2plaza-200x--6.webp",
+      "/products/sabana-diseno-americano-torero-premiun-full-2plaza-200x--7.webp"
     ],
-    "description": "Sabana Diseño Americano Torero Premiun Full 2plaza 200x 230cm 140x200+40cm 50 X 70cm. Características: 1 SABANA SUPERIOR, 1 SABANA AJUSTABLE, 2 FUNDAS DE ALMOHADAS.",
+    "description": "Sabana Diseño Americano Torero Premiun Full 2plaza 200x 230cm 140x200+40cm 50 X 70cm — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 1 sabana superior, 1 sabana ajustable, 2 fundas de almohadas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "1 SABANA SUPERIOR",
       "1 SABANA AJUSTABLE",
@@ -1143,11 +1143,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 11,
-    "image": "/products/IMG-20261228-WA0146.jpg",
+    "image": "/products/cabina-para-unas-led-uv-48-wt.webp",
     "images": [
-      "/products/IMG-20261228-WA0146.jpg"
+      "/products/cabina-para-unas-led-uv-48-wt.webp"
     ],
-    "description": "Cabina Para Uñas (led/uv · 48 Wt). Características: LED/UV, 48 WT.",
+    "description": "Cabina Para Uñas (led/uv · 48 Wt) — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Led/uv, 48 wt. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "LED/UV",
       "48 WT"
@@ -1167,11 +1167,11 @@ const RAW_PRODUCTS = [
     "badge": "REINGRESO",
     "condition": "Nuevo",
     "stock": 14,
-    "image": "/products/IMG-20261228-WA0150.jpg",
+    "image": "/products/foco-camara.webp",
     "images": [
-      "/products/IMG-20261228-WA0150.jpg"
+      "/products/foco-camara.webp"
     ],
-    "description": "Foco Camara — Producto nuevo disponible para entrega inmediata o envío.",
+    "description": "Foco Camara — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": []
   },
   {
@@ -1188,11 +1188,11 @@ const RAW_PRODUCTS = [
     "badge": "REINGRESO",
     "condition": "Nuevo",
     "stock": 17,
-    "image": "/products/IMG-20261228-WA0151.jpg",
+    "image": "/products/kit-peluquera-planchita-buclera.webp",
     "images": [
-      "/products/IMG-20261228-WA0151.jpg"
+      "/products/kit-peluquera-planchita-buclera.webp"
     ],
-    "description": "Kit Peluquera (planchita · Buclera). Características: PLANCHITA, BUCLERA, PEINE, 450°.",
+    "description": "Kit Peluquera (planchita · Buclera) — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Planchita, Buclera, Peine, 450°. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "PLANCHITA",
       "BUCLERA",
@@ -1214,11 +1214,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 20,
-    "image": "/products/IMG-20261228-WA0153.jpg",
+    "image": "/products/planchita-luo-950.webp",
     "images": [
-      "/products/IMG-20261228-WA0153.jpg"
+      "/products/planchita-luo-950.webp"
     ],
-    "description": "Planchita (luo · 950°). Características: LUO, 950°.",
+    "description": "Planchita (luo · 950°) — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Luo, 950°. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "LUO",
       "950°"
@@ -1238,11 +1238,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 23,
-    "image": "/products/obed_IMG-20261226-WA0006.jpg",
+    "image": "/products/set-de-3-moldes-para-torta-desmontables-24-26-y-28-cm.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0006.jpg"
+      "/products/set-de-3-moldes-para-torta-desmontables-24-26-y-28-cm.webp"
     ],
-    "description": "Set de 3 Moldes para Torta Desmontables (24, 26 y 28 cm). Características: 3 medidas: 24, 26 y 28 cm, Antiadherentes.",
+    "description": "Set de 3 Moldes para Torta Desmontables (24, 26 y 28 cm) — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 3 medidas: 24, 26 y 28 cm, Antiadherentes. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "3 medidas: 24, 26 y 28 cm",
       "Antiadherentes"
@@ -1262,11 +1262,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 26,
-    "image": "/products/obed_IMG-20261226-WA0009.jpg",
+    "image": "/products/planchita-de-cabello-digital-450-f.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0009.jpg"
+      "/products/planchita-de-cabello-digital-450-f.webp"
     ],
-    "description": "Planchita de Cabello Digital 450°F. Características: Temperatura hasta 450°F, Display LED digital.",
+    "description": "Planchita de Cabello Digital 450°F — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Temperatura hasta 450°F, Display LED digital. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Temperatura hasta 450°F",
       "Display LED digital"
@@ -1286,11 +1286,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 29,
-    "image": "/products/obed_IMG-20261226-WA0010.jpg",
+    "image": "/products/cepillo-secador-alisador-dinax.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0010.jpg"
+      "/products/cepillo-secador-alisador-dinax.webp"
     ],
-    "description": "Cepillo Secador Alisador Dinax. Características: Seca, alisa y da volumen, Cerdas mixtas.",
+    "description": "Cepillo Secador Alisador Dinax — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Seca, alisa y da volumen, Cerdas mixtas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Seca, alisa y da volumen",
       "Cerdas mixtas"
@@ -1310,11 +1310,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 12,
-    "image": "/products/obed_IMG-20261226-WA0011.jpg",
+    "image": "/products/reposera-plegable-reforzada-apoyabrazos-de-madera.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0011.jpg"
+      "/products/reposera-plegable-reforzada-apoyabrazos-de-madera.webp"
     ],
-    "description": "Reposera Plegable Reforzada Apoyabrazos de Madera. Características: Estructura reforzada, Apoyabrazos de madera.",
+    "description": "Reposera Plegable Reforzada Apoyabrazos de Madera — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Estructura reforzada, Apoyabrazos de madera. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Estructura reforzada",
       "Apoyabrazos de madera"
@@ -1334,11 +1334,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 15,
-    "image": "/products/obed_IMG-20261226-WA0012.jpg",
+    "image": "/products/anafe-electrico-doble-hornalla-mast-2000w.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0012.jpg"
+      "/products/anafe-electrico-doble-hornalla-mast-2000w.webp"
     ],
-    "description": "Anafe Eléctrico Doble Hornalla MAST 2000W. Características: Potencia 2000W, 2 hornallas espiral regulables.",
+    "description": "Anafe Eléctrico Doble Hornalla MAST 2000W — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Potencia 2000W, 2 hornallas espiral regulables. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Potencia 2000W",
       "2 hornallas espiral regulables"
@@ -1358,11 +1358,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 18,
-    "image": "/products/obed_IMG-20261226-WA0013.jpg",
+    "image": "/products/aspiradora-portatil-inalambrica-dfo.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0013.jpg"
+      "/products/aspiradora-portatil-inalambrica-dfo.webp"
     ],
-    "description": "Aspiradora Portátil Inalámbrica DFO. Características: Función soplado y aspirado, Carga USB.",
+    "description": "Aspiradora Portátil Inalámbrica DFO — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Función soplado y aspirado, Carga USB. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Función soplado y aspirado",
       "Carga USB"
@@ -1382,11 +1382,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 21,
-    "image": "/products/obed_IMG-20261226-WA0014.jpg",
+    "image": "/products/multimetro-digital-ingco-dm360011-cat-iii-600v.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0014.jpg"
+      "/products/multimetro-digital-ingco-dm360011-cat-iii-600v.webp"
     ],
-    "description": "Multímetro Digital INGCO DM360011 CAT III 600V. Características: 2000 cuentas, Incluye puntas de prueba y pilas.",
+    "description": "Multímetro Digital INGCO DM360011 CAT III 600V — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: 2000 cuentas, Incluye puntas de prueba y pilas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "2000 cuentas",
       "Incluye puntas de prueba y pilas"
@@ -1406,11 +1406,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 24,
-    "image": "/products/obed_IMG-20261226-WA0015.jpg",
+    "image": "/products/anafe-a-gas-chamalux-luana-4-hornallas-vidrio-templado.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0015.jpg"
+      "/products/anafe-a-gas-chamalux-luana-4-hornallas-vidrio-templado.webp"
     ],
-    "description": "Anafe a Gas Chamalux Luana 4 Hornallas Vidrio Templado. Características: 4 hornallas, Mesada de vidrio templado negro.",
+    "description": "Anafe a Gas Chamalux Luana 4 Hornallas Vidrio Templado — Producto nuevo de nuestra sección Electrodomésticos en TiendaLibre. Características destacadas: 4 hornallas, Mesada de vidrio templado negro. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "4 hornallas",
       "Mesada de vidrio templado negro"
@@ -1430,11 +1430,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 27,
-    "image": "/products/obed_IMG-20261226-WA0016.jpg",
+    "image": "/products/mini-camara-de-seguridad-wifi-dinax-link.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0016.jpg"
+      "/products/mini-camara-de-seguridad-wifi-dinax-link.webp"
     ],
-    "description": "Mini Cámara de Seguridad WiFi Dinax Link. Características: Conexión WiFi, Visión nocturna.",
+    "description": "Mini Cámara de Seguridad WiFi Dinax Link — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Conexión WiFi, Visión nocturna. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Conexión WiFi",
       "Visión nocturna"
@@ -1454,11 +1454,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 10,
-    "image": "/products/obed_IMG-20261226-WA0017.jpg",
+    "image": "/products/torre-de-sonido-ken-brown-boom-10-bluetooth-led.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0017.jpg"
+      "/products/torre-de-sonido-ken-brown-boom-10-bluetooth-led.webp"
     ],
-    "description": "Torre de Sonido Ken Brown Boom 10 Bluetooth LED. Características: Batería 12V 4500mAh, Entrada guitarra y micrófono, TWS.",
+    "description": "Torre de Sonido Ken Brown Boom 10 Bluetooth LED — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Batería 12V 4500mAh, Entrada guitarra y micrófono, TWS. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Batería 12V 4500mAh",
       "Entrada guitarra y micrófono, TWS"
@@ -1478,11 +1478,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 13,
-    "image": "/products/obed_IMG-20261226-WA0018.jpg",
+    "image": "/products/set-utensilios-de-cocina-silicona-cuchillos-tabla-19-pie.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0018.jpg"
+      "/products/set-utensilios-de-cocina-silicona-cuchillos-tabla-19-pie.webp"
     ],
-    "description": "Set Utensilios de Cocina Silicona + Cuchillos + Tabla 19 Piezas. Características: 19 piezas con mango de madera, Incluye tabla y cuchillos.",
+    "description": "Set Utensilios de Cocina Silicona + Cuchillos + Tabla 19 Piezas — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 19 piezas con mango de madera, Incluye tabla y cuchillos. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "19 piezas con mango de madera",
       "Incluye tabla y cuchillos"
@@ -1502,11 +1502,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 16,
-    "image": "/products/obed_IMG-20261226-WA0019.jpg",
+    "image": "/products/secador-de-pelo-profesional-suono-2000w.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0019.jpg"
+      "/products/secador-de-pelo-profesional-suono-2000w.webp"
     ],
-    "description": "Secador de Pelo Profesional Suono 2000W. Características: Potencia 2000W, Incluye difusor, boquilla y 2 peines.",
+    "description": "Secador de Pelo Profesional Suono 2000W — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Potencia 2000W, Incluye difusor, boquilla y 2 peines. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Potencia 2000W",
       "Incluye difusor, boquilla y 2 peines"
@@ -1526,11 +1526,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 19,
-    "image": "/products/obed_IMG-20261226-WA0020.jpg",
+    "image": "/products/ventilador-de-techo-led-retractil-con-control-remoto.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0020.jpg"
+      "/products/ventilador-de-techo-led-retractil-con-control-remoto.webp"
     ],
-    "description": "Ventilador de Techo LED Retráctil con Control Remoto. Características: Aspas retráctiles transparentes, Luz LED 3 tonos + control remoto.",
+    "description": "Ventilador de Techo LED Retráctil con Control Remoto — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Aspas retráctiles transparentes, Luz LED 3 tonos + control remoto. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Aspas retráctiles transparentes",
       "Luz LED 3 tonos + control remoto"
@@ -1550,11 +1550,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 22,
-    "image": "/products/obed_IMG-20261226-WA0023.jpg",
+    "image": "/products/taladro-atornillador-inalambrico-20v-2-baterias-maletin.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0023.jpg"
+      "/products/taladro-atornillador-inalambrico-20v-2-baterias-maletin.webp"
     ],
-    "description": "Taladro Atornillador Inalámbrico 20V + 2 Baterías + Maletín. Características: 20V con 2 baterías de litio, Incluye brocas, puntas, dados y maletín.",
+    "description": "Taladro Atornillador Inalámbrico 20V + 2 Baterías + Maletín — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: 20V con 2 baterías de litio, Incluye brocas, puntas, dados y maletín. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "20V con 2 baterías de litio",
       "Incluye brocas, puntas, dados y maletín"
@@ -1574,11 +1574,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 25,
-    "image": "/products/obed_IMG-20261226-WA0024.jpg",
+    "image": "/products/silla-de-camping-plegable-con-apoyabrazos-y-posavasos.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0024.jpg"
+      "/products/silla-de-camping-plegable-con-apoyabrazos-y-posavasos.webp"
     ],
-    "description": "Silla de Camping Plegable con Apoyabrazos y Posavasos. Características: Estructura metálica plegable, Posavasos integrado.",
+    "description": "Silla de Camping Plegable con Apoyabrazos y Posavasos — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Estructura metálica plegable, Posavasos integrado. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Estructura metálica plegable",
       "Posavasos integrado"
@@ -1598,11 +1598,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 28,
-    "image": "/products/obed_IMG-20261226-WA0034.jpg",
+    "image": "/products/pava-hervidora-electrica-mast-acero-inoxidable-2l.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0034.jpg"
+      "/products/pava-hervidora-electrica-mast-acero-inoxidable-2l.webp"
     ],
-    "description": "Pava Hervidora Eléctrica MAST Acero Inoxidable 2L. Características: Capacidad 2 litros, Cuerpo de acero inoxidable.",
+    "description": "Pava Hervidora Eléctrica MAST Acero Inoxidable 2L — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Capacidad 2 litros, Cuerpo de acero inoxidable. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Capacidad 2 litros",
       "Cuerpo de acero inoxidable"
@@ -1622,11 +1622,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 11,
-    "image": "/products/obed_IMG-20261226-WA0035.jpg",
+    "image": "/products/sillon-director-reposera-plegable-tejida.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0035.jpg"
+      "/products/sillon-director-reposera-plegable-tejida.webp"
     ],
-    "description": "Sillón Director / Reposera Plegable Tejida. Características: Cinta tejida reforzada, Apoyabrazos de madera.",
+    "description": "Sillón Director / Reposera Plegable Tejida — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Cinta tejida reforzada, Apoyabrazos de madera. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Cinta tejida reforzada",
       "Apoyabrazos de madera"
@@ -1646,11 +1646,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 14,
-    "image": "/products/obed_IMG-20261226-WA0036.jpg",
+    "image": "/products/desmalezadora-a-gasolina-energy-52cc-1450w.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0036.jpg"
+      "/products/desmalezadora-a-gasolina-energy-52cc-1450w.webp"
     ],
-    "description": "Desmalezadora a Gasolina Energy 52cc 1450W. Características: Motor 52cc 1.45kW, Incluye arnés y accesorios.",
+    "description": "Desmalezadora a Gasolina Energy 52cc 1450W — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Motor 52cc 1.45kW, Incluye arnés y accesorios. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Motor 52cc 1.45kW",
       "Incluye arnés y accesorios"
@@ -1670,11 +1670,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 17,
-    "image": "/products/obed_IMG-20261226-WA0038.jpg",
+    "image": "/products/maquina-de-donas-electrica-dinax.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0038.jpg"
+      "/products/maquina-de-donas-electrica-dinax.webp"
     ],
-    "description": "Máquina de Donas Eléctrica Dinax. Características: Placas antiadherentes, Cocción rápida.",
+    "description": "Máquina de Donas Eléctrica Dinax — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Placas antiadherentes, Cocción rápida. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Placas antiadherentes",
       "Cocción rápida"
@@ -1694,11 +1694,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 20,
-    "image": "/products/obed_IMG-20261226-WA0039.jpg",
+    "image": "/products/combo-cuidado-personal-3-en-1-dinax-style.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0039.jpg"
+      "/products/combo-cuidado-personal-3-en-1-dinax-style.webp"
     ],
-    "description": "Combo Cuidado Personal 3 en 1 Dinax Style. Características: 1 afeitadora USB, 2 cortadoras de cabello profesionales USB.",
+    "description": "Combo Cuidado Personal 3 en 1 Dinax Style — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: 1 afeitadora USB, 2 cortadoras de cabello profesionales USB. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "1 afeitadora USB",
       "2 cortadoras de cabello profesionales USB"
@@ -1718,11 +1718,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 23,
-    "image": "/products/obed_IMG-20261226-WA0041.jpg",
+    "image": "/products/fabrica-raviolera-cortante-de-pastas-waggs.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0041.jpg"
+      "/products/fabrica-raviolera-cortante-de-pastas-waggs.webp"
     ],
-    "description": "Fábrica Raviolera + Cortante de Pastas Waggs. Características: Acero inoxidable, Incluye cortante de pastas.",
+    "description": "Fábrica Raviolera + Cortante de Pastas Waggs — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Acero inoxidable, Incluye cortante de pastas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Acero inoxidable",
       "Incluye cortante de pastas"
@@ -1742,11 +1742,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 26,
-    "image": "/products/obed_IMG-20261226-WA0042.jpg",
+    "image": "/products/dispenser-automatico-de-agua-usb.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0042.jpg"
+      "/products/dispenser-automatico-de-agua-usb.webp"
     ],
-    "description": "Dispenser Automático de Agua USB. Características: Carga USB-C, Manguera de silicona.",
+    "description": "Dispenser Automático de Agua USB — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Carga USB-C, Manguera de silicona. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Carga USB-C",
       "Manguera de silicona"
@@ -1766,11 +1766,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 29,
-    "image": "/products/obed_IMG-20261226-WA0043.jpg",
+    "image": "/products/sierra-caladora-profesional-salkor-800w-skpr8000.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0043.jpg"
+      "/products/sierra-caladora-profesional-salkor-800w-skpr8000.webp"
     ],
-    "description": "Sierra Caladora Profesional Salkor 800W SKPR8000. Características: 800W velocidad variable, 4 posiciones pendulares, base aluminio.",
+    "description": "Sierra Caladora Profesional Salkor 800W SKPR8000 — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: 800W velocidad variable, 4 posiciones pendulares, base aluminio. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "800W velocidad variable",
       "4 posiciones pendulares, base aluminio"
@@ -1790,11 +1790,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 12,
-    "image": "/products/obed_IMG-20261226-WA0045.jpg",
+    "image": "/products/caja-de-herramientas-profesional-46-piezas-1-4.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0045.jpg"
+      "/products/caja-de-herramientas-profesional-46-piezas-1-4.webp"
     ],
-    "description": "Caja de Herramientas Profesional 46 Piezas 1/4\". Características: 46 piezas cromo vanadio, Llave crique, tubos y puntas.",
+    "description": "Caja de Herramientas Profesional 46 Piezas 1/4\" — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: 46 piezas cromo vanadio, Llave crique, tubos y puntas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "46 piezas cromo vanadio",
       "Llave crique, tubos y puntas"
@@ -1814,11 +1814,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 15,
-    "image": "/products/obed_IMG-20261226-WA0047.jpg",
+    "image": "/products/juego-de-3-sartenes-antiadherentes-tramontina-linz.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0047.jpg"
+      "/products/juego-de-3-sartenes-antiadherentes-tramontina-linz.webp"
     ],
-    "description": "Juego de 3 Sartenes Antiadherentes Tramontina Linz. Características: 3 piezas Starflon Max, Mango baquelita antitérmico.",
+    "description": "Juego de 3 Sartenes Antiadherentes Tramontina Linz — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 3 piezas Starflon Max, Mango baquelita antitérmico. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "3 piezas Starflon Max",
       "Mango baquelita antitérmico"
@@ -1838,11 +1838,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 18,
-    "image": "/products/obed_IMG-20261226-WA0048.jpg",
+    "image": "/products/juego-mesa-plegable-2-sillas-simil-madera.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0048.jpg"
+      "/products/juego-mesa-plegable-2-sillas-simil-madera.webp"
     ],
-    "description": "Juego Mesa Plegable + 2 Sillas Símil Madera. Características: Mesa + 2 sillas plegables, Estructura metálica liviana.",
+    "description": "Juego Mesa Plegable + 2 Sillas Símil Madera — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Mesa + 2 sillas plegables, Estructura metálica liviana. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Mesa + 2 sillas plegables",
       "Estructura metálica liviana"
@@ -1862,11 +1862,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 21,
-    "image": "/products/obed_IMG-20261226-WA0050.jpg",
+    "image": "/products/bordeadora-electrica-petri-p-35.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0050.jpg"
+      "/products/bordeadora-electrica-petri-p-35.webp"
     ],
-    "description": "Bordeadora Eléctrica Petri P-35. Características: Industria Argentina, Empuñadura ergonómica.",
+    "description": "Bordeadora Eléctrica Petri P-35 — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Industria Argentina, Empuñadura ergonómica. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Industria Argentina",
       "Empuñadura ergonómica"
@@ -1886,11 +1886,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 24,
-    "image": "/products/obed_IMG-20261226-WA0075.jpg",
+    "image": "/products/lavarropas-semiautomatico-drean-5-kg.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0075.jpg"
+      "/products/lavarropas-semiautomatico-drean-5-kg.webp"
     ],
-    "description": "Lavarropas Semiautomático Drean 5 kg. Características: Capacidad 5 kg, 7 programas de lavado.",
+    "description": "Lavarropas Semiautomático Drean 5 kg — Producto nuevo de nuestra sección Electrodomésticos en TiendaLibre. Características destacadas: Capacidad 5 kg, 7 programas de lavado. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Capacidad 5 kg",
       "7 programas de lavado"
@@ -1910,11 +1910,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 27,
-    "image": "/products/obed_IMG-20261226-WA0076.jpg",
+    "image": "/products/smart-tv-rca-40-pulgadas-full-hd.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0076.jpg"
+      "/products/smart-tv-rca-40-pulgadas-full-hd.webp"
     ],
-    "description": "Smart TV RCA 40 Pulgadas Full HD. Características: Pantalla 40 pulgadas, Google TV / Apps integradas.",
+    "description": "Smart TV RCA 40 Pulgadas Full HD — Producto nuevo de nuestra sección Electrodomésticos en TiendaLibre. Características destacadas: Pantalla 40 pulgadas, Google TV / Apps integradas. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Pantalla 40 pulgadas",
       "Google TV / Apps integradas"
@@ -1934,11 +1934,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 10,
-    "image": "/products/obed_IMG-20261226-WA0077.jpg",
+    "image": "/products/desmalezadora-naftera-lusqtoff-ld52-7-52cc.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0077.jpg"
+      "/products/desmalezadora-naftera-lusqtoff-ld52-7-52cc.webp"
     ],
-    "description": "Desmalezadora Naftera Lüsqtoff LD52-7 52cc. Características: Motor 52cc, Uso intensivo.",
+    "description": "Desmalezadora Naftera Lüsqtoff LD52-7 52cc — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Motor 52cc, Uso intensivo. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Motor 52cc",
       "Uso intensivo"
@@ -1958,11 +1958,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 13,
-    "image": "/products/obed_IMG-20261226-WA0078.jpg",
+    "image": "/products/bicicleta-infantil-rosa-rodado-12-con-rueditas.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0078.jpg"
+      "/products/bicicleta-infantil-rosa-rodado-12-con-rueditas.webp"
     ],
-    "description": "Bicicleta Infantil Rosa Rodado 12 con Rueditas. Características: Rodado 12 con rueditas, Incluye canasto.",
+    "description": "Bicicleta Infantil Rosa Rodado 12 con Rueditas — Producto nuevo de nuestra sección Bicicletas y Rodados en TiendaLibre. Características destacadas: Rodado 12 con rueditas, Incluye canasto. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Rodado 12 con rueditas",
       "Incluye canasto"
@@ -1982,11 +1982,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 16,
-    "image": "/products/obed_IMG-20261226-WA0079.jpg",
+    "image": "/products/bicicleta-infantil-fireman-rodado-12-con-rueditas.webp",
     "images": [
-      "/products/obed_IMG-20261226-WA0079.jpg"
+      "/products/bicicleta-infantil-fireman-rodado-12-con-rueditas.webp"
     ],
-    "description": "Bicicleta Infantil Fireman Rodado 12 con Rueditas. Características: Rodado 12 con rueditas, Canasto delantero.",
+    "description": "Bicicleta Infantil Fireman Rodado 12 con Rueditas — Producto nuevo de nuestra sección Bicicletas y Rodados en TiendaLibre. Características destacadas: Rodado 12 con rueditas, Canasto delantero. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Rodado 12 con rueditas",
       "Canasto delantero"
@@ -2006,11 +2006,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 19,
-    "image": "/products/obed_IMG-20261228-WA0022.jpg",
+    "image": "/products/bicicleta-mountain-bike-tigris-rodado-29.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0022.jpg"
+      "/products/bicicleta-mountain-bike-tigris-rodado-29.webp"
     ],
-    "description": "Bicicleta Mountain Bike Tigris Rodado 29. Características: Rodado 29, Frenos a disco y suspensión delantera.",
+    "description": "Bicicleta Mountain Bike Tigris Rodado 29 — Producto nuevo de nuestra sección Bicicletas y Rodados en TiendaLibre. Características destacadas: Rodado 29, Frenos a disco y suspensión delantera. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Rodado 29",
       "Frenos a disco y suspensión delantera"
@@ -2030,11 +2030,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 22,
-    "image": "/products/obed_IMG-20261228-WA0028.jpg",
+    "image": "/products/torno-electrico-para-unas-salon-nails.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0028.jpg"
+      "/products/torno-electrico-para-unas-salon-nails.webp"
     ],
-    "description": "Torno Eléctrico para Uñas Salon Nails. Características: Recargable, Incluye set de fresas y limas.",
+    "description": "Torno Eléctrico para Uñas Salon Nails — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Recargable, Incluye set de fresas y limas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Recargable",
       "Incluye set de fresas y limas"
@@ -2054,11 +2054,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 25,
-    "image": "/products/obed_IMG-20261228-WA0029.jpg",
+    "image": "/products/secador-de-pelo-alta-velocidad.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0029.jpg"
+      "/products/secador-de-pelo-alta-velocidad.webp"
     ],
-    "description": "Secador de Pelo Alta Velocidad. Características: Motor alta velocidad, Incluye boquilla concentradora.",
+    "description": "Secador de Pelo Alta Velocidad — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Motor alta velocidad, Incluye boquilla concentradora. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Motor alta velocidad",
       "Incluye boquilla concentradora"
@@ -2078,11 +2078,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 28,
-    "image": "/products/obed_IMG-20261228-WA0030.jpg",
+    "image": "/products/maquina-de-algodon-de-azucar-om.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0030.jpg"
+      "/products/maquina-de-algodon-de-azucar-om.webp"
     ],
-    "description": "Máquina de Algodón de Azúcar OM. Características: Ideal para eventos y hogar, Incluye cuchara medidora.",
+    "description": "Máquina de Algodón de Azúcar OM — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Ideal para eventos y hogar, Incluye cuchara medidora. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Ideal para eventos y hogar",
       "Incluye cuchara medidora"
@@ -2102,11 +2102,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 11,
-    "image": "/products/obed_IMG-20261228-WA0031.jpg",
+    "image": "/products/maquina-de-coser-om-sm-505-12-puntadas.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0031.jpg"
+      "/products/maquina-de-coser-om-sm-505-12-puntadas.webp"
     ],
-    "description": "Máquina de Coser OM SM-505 12 Puntadas. Características: 12 tipos de puntadas, Incluye pedal y accesorios.",
+    "description": "Máquina de Coser OM SM-505 12 Puntadas — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 12 tipos de puntadas, Incluye pedal y accesorios. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "12 tipos de puntadas",
       "Incluye pedal y accesorios"
@@ -2126,11 +2126,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 14,
-    "image": "/products/obed_IMG-20261228-WA0032.jpg",
+    "image": "/products/pistola-aplicadora-de-silicona-lusqtoff-pasl22-8.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0032.jpg"
+      "/products/pistola-aplicadora-de-silicona-lusqtoff-pasl22-8.webp"
     ],
-    "description": "Pistola Aplicadora de Silicona Lüsqtoff PASL22-8. Características: Estructura metálica reforzada.",
+    "description": "Pistola Aplicadora de Silicona Lüsqtoff PASL22-8 — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Estructura metálica reforzada. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Estructura metálica reforzada"
     ]
@@ -2149,11 +2149,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 17,
-    "image": "/products/obed_IMG-20261228-WA0033.jpg",
+    "image": "/products/cortapelo-3-en-1-pro-recargable-om-7213.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0033.jpg"
+      "/products/cortapelo-3-en-1-pro-recargable-om-7213.webp"
     ],
-    "description": "Cortapelo 3 en 1 Pro Recargable OM-7213. Características: Pelo, barba y nariz, Batería recargable.",
+    "description": "Cortapelo 3 en 1 Pro Recargable OM-7213 — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Pelo, barba y nariz, Batería recargable. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Pelo, barba y nariz",
       "Batería recargable"
@@ -2173,11 +2173,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 20,
-    "image": "/products/obed_IMG-20261228-WA0034.jpg",
+    "image": "/products/cortapelo-profesional-dragon-805-pantalla-digital.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0034.jpg"
+      "/products/cortapelo-profesional-dragon-805-pantalla-digital.webp"
     ],
-    "description": "Cortapelo Profesional Dragón 805 Pantalla Digital. Características: Pantalla LED de batería, Carga USB-C, 120 min autonomía.",
+    "description": "Cortapelo Profesional Dragón 805 Pantalla Digital — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Pantalla LED de batería, Carga USB-C, 120 min autonomía. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Pantalla LED de batería",
       "Carga USB-C, 120 min autonomía"
@@ -2197,11 +2197,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 23,
-    "image": "/products/obed_IMG-20261228-WA0035.jpg",
+    "image": "/products/cables-de-arranque-puente-bateria-800amp-con-bolso.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0035.jpg"
+      "/products/cables-de-arranque-puente-bateria-800amp-con-bolso.webp"
     ],
-    "description": "Cables de Arranque Puente Batería 800AMP con Bolso. Características: Capacidad 800AMP, Incluye bolso de transporte.",
+    "description": "Cables de Arranque Puente Batería 800AMP con Bolso — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Capacidad 800AMP, Incluye bolso de transporte. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Capacidad 800AMP",
       "Incluye bolso de transporte"
@@ -2221,11 +2221,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 26,
-    "image": "/products/obed_IMG-20261228-WA0036.jpg",
+    "image": "/products/parlante-portatil-x-2652-bluetooth.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0036.jpg"
+      "/products/parlante-portatil-x-2652-bluetooth.webp"
     ],
-    "description": "Parlante Portátil X-2652 Bluetooth. Características: Conexión Bluetooth, Carga USB-C.",
+    "description": "Parlante Portátil X-2652 Bluetooth — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Conexión Bluetooth, Carga USB-C. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Conexión Bluetooth",
       "Carga USB-C"
@@ -2245,11 +2245,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 29,
-    "image": "/products/obed_IMG-20261228-WA0037.jpg",
+    "image": "/products/cortapelo-trimmer-vintage-t9-profesional.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0037.jpg"
+      "/products/cortapelo-trimmer-vintage-t9-profesional.webp"
     ],
-    "description": "Cortapelo Trimmer Vintage T9 Profesional. Características: Cuerpo metálico grabado, Carga USB + peines.",
+    "description": "Cortapelo Trimmer Vintage T9 Profesional — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Cuerpo metálico grabado, Carga USB + peines. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Cuerpo metálico grabado",
       "Carga USB + peines"
@@ -2269,11 +2269,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 12,
-    "image": "/products/obed_IMG-20261228-WA0038.jpg",
+    "image": "/products/bolso-termico-conservadora-portatil.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0038.jpg"
+      "/products/bolso-termico-conservadora-portatil.webp"
     ],
-    "description": "Bolso Térmico Conservadora Portátil. Características: Interior térmico aislante, Correa regulable.",
+    "description": "Bolso Térmico Conservadora Portátil — Producto nuevo de nuestra sección Termos y Conservadoras en TiendaLibre. Características destacadas: Interior térmico aislante, Correa regulable. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Interior térmico aislante",
       "Correa regulable"
@@ -2293,11 +2293,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 15,
-    "image": "/products/obed_IMG-20261228-WA0039.jpg",
+    "image": "/products/botitas-cortas-mujer-beige-con-dije.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0039.jpg"
+      "/products/botitas-cortas-mujer-beige-con-dije.webp"
     ],
-    "description": "Botitas Cortas Mujer Beige con Dije. Características: Cierre lateral, Base track antideslizante.",
+    "description": "Botitas Cortas Mujer Beige con Dije — Producto nuevo de nuestra sección Calzado en TiendaLibre. Características destacadas: Cierre lateral, Base track antideslizante. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Cierre lateral",
       "Base track antideslizante"
@@ -2317,11 +2317,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 18,
-    "image": "/products/obed_IMG-20261228-WA0040.jpg",
+    "image": "/products/mini-proyector-led-portatil-con-control-remoto.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0040.jpg"
+      "/products/mini-proyector-led-portatil-con-control-remoto.webp"
     ],
-    "description": "Mini Proyector LED Portátil con Control Remoto. Características: Soporte giratorio 180°, Incluye control remoto y fuente.",
+    "description": "Mini Proyector LED Portátil con Control Remoto — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Soporte giratorio 180°, Incluye control remoto y fuente. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Soporte giratorio 180°",
       "Incluye control remoto y fuente"
@@ -2341,11 +2341,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 21,
-    "image": "/products/obed_IMG-20261228-WA0042.jpg",
+    "image": "/products/depiladora-multifuncion-4-en-1-om-6055.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0042.jpg"
+      "/products/depiladora-multifuncion-4-en-1-om-6055.webp"
     ],
-    "description": "Depiladora Multifunción 4 en 1 OM-6055. Características: 4 cabezales intercambiables, Carga USB.",
+    "description": "Depiladora Multifunción 4 en 1 OM-6055 — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: 4 cabezales intercambiables, Carga USB. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "4 cabezales intercambiables",
       "Carga USB"
@@ -2365,11 +2365,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 24,
-    "image": "/products/obed_IMG-20261228-WA0043.jpg",
+    "image": "/products/microfono-dinamico-netmak-con-cable.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0043.jpg"
+      "/products/microfono-dinamico-netmak-con-cable.webp"
     ],
-    "description": "Micrófono Dinámico Netmak con Cable. Características: Interruptor ON/OFF, Incluye cable.",
+    "description": "Micrófono Dinámico Netmak con Cable — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Interruptor ON/OFF, Incluye cable. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Interruptor ON/OFF",
       "Incluye cable"
@@ -2389,11 +2389,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 27,
-    "image": "/products/obed_IMG-20261228-WA0044.jpg",
+    "image": "/products/cortador-y-rallador-de-verduras-multifuncion-16-piezas.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0044.jpg"
+      "/products/cortador-y-rallador-de-verduras-multifuncion-16-piezas.webp"
     ],
-    "description": "Cortador y Rallador de Verduras Multifunción 16 Piezas. Características: 16 piezas intercambiables, Contenedor transparente.",
+    "description": "Cortador y Rallador de Verduras Multifunción 16 Piezas — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 16 piezas intercambiables, Contenedor transparente. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "16 piezas intercambiables",
       "Contenedor transparente"
@@ -2413,11 +2413,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 10,
-    "image": "/products/obed_IMG-20261228-WA0046.jpg",
+    "image": "/products/parlante-radio-retro-bluetooth-portatil-verde.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0046.jpg"
+      "/products/parlante-radio-retro-bluetooth-portatil-verde.webp"
     ],
-    "description": "Parlante Radio Retro Bluetooth Portátil Verde. Características: Diseño retro con manija, Bluetooth + Radio FM.",
+    "description": "Parlante Radio Retro Bluetooth Portátil Verde — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Diseño retro con manija, Bluetooth + Radio FM. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Diseño retro con manija",
       "Bluetooth + Radio FM"
@@ -2437,11 +2437,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 13,
-    "image": "/products/obed_IMG-20261228-WA0049.jpg",
+    "image": "/products/hidrolavadora-lusqtoff-hl1400-7-1400w.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0049.jpg"
+      "/products/hidrolavadora-lusqtoff-hl1400-7-1400w.webp"
     ],
-    "description": "Hidrolavadora Lüsqtoff HL1400-7 1400W. Características: Potencia 1400W, Incluye lanza, pistola y manguera.",
+    "description": "Hidrolavadora Lüsqtoff HL1400-7 1400W — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Potencia 1400W, Incluye lanza, pistola y manguera. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Potencia 1400W",
       "Incluye lanza, pistola y manguera"
@@ -2461,11 +2461,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 16,
-    "image": "/products/obed_IMG-20261228-WA0050.jpg",
+    "image": "/products/masajeador-facial-y-cuello-antiarrugas-led-es-1081.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0050.jpg"
+      "/products/masajeador-facial-y-cuello-antiarrugas-led-es-1081.webp"
     ],
-    "description": "Masajeador Facial y Cuello Antiarrugas LED ES-1081. Características: Luz pulsada LED, Reductor de arrugas.",
+    "description": "Masajeador Facial y Cuello Antiarrugas LED ES-1081 — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Luz pulsada LED, Reductor de arrugas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Luz pulsada LED",
       "Reductor de arrugas"
@@ -2485,11 +2485,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 19,
-    "image": "/products/obed_IMG-20261228-WA0051.jpg",
+    "image": "/products/mini-climatizador-enfriador-de-aire-portatil-usb-c.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0051.jpg"
+      "/products/mini-climatizador-enfriador-de-aire-portatil-usb-c.webp"
     ],
-    "description": "Mini Climatizador Enfriador de Aire Portátil USB-C. Características: Depósito de agua superior, Alimentación USB-C.",
+    "description": "Mini Climatizador Enfriador de Aire Portátil USB-C — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Depósito de agua superior, Alimentación USB-C. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Depósito de agua superior",
       "Alimentación USB-C"
@@ -2509,11 +2509,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 22,
-    "image": "/products/obed_IMG-20261228-WA0052.jpg",
+    "image": "/products/depiladora-femenina-recargable-lady-shaver.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0052.jpg"
+      "/products/depiladora-femenina-recargable-lady-shaver.webp"
     ],
-    "description": "Depiladora Femenina Recargable Lady Shaver. Características: Doble hoja suave, Recargable por cable.",
+    "description": "Depiladora Femenina Recargable Lady Shaver — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: Doble hoja suave, Recargable por cable. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Doble hoja suave",
       "Recargable por cable"
@@ -2533,11 +2533,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 25,
-    "image": "/products/obed_IMG-20261228-WA0053.jpg",
+    "image": "/products/perchero-porta-llaves-metalico-welcome.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0053.jpg"
+      "/products/perchero-porta-llaves-metalico-welcome.webp"
     ],
-    "description": "Perchero Porta Llaves Metálico \"Welcome\". Características: Metal negro, 7 ganchos.",
+    "description": "Perchero Porta Llaves Metálico \"Welcome\" — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Metal negro, 7 ganchos. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Metal negro",
       "7 ganchos"
@@ -2557,11 +2557,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 28,
-    "image": "/products/obed_IMG-20261228-WA0054.jpg",
+    "image": "/products/licuadora-portatil-usb-recargable-doble-vaso.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0054.jpg"
+      "/products/licuadora-portatil-usb-recargable-doble-vaso.webp"
     ],
-    "description": "Licuadora Portátil USB Recargable Doble Vaso. Características: Incluye 2 vasos, Carga USB.",
+    "description": "Licuadora Portátil USB Recargable Doble Vaso — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Incluye 2 vasos, Carga USB. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Incluye 2 vasos",
       "Carga USB"
@@ -2581,11 +2581,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 11,
-    "image": "/products/obed_IMG-20261228-WA0055.jpg",
+    "image": "/products/tenaza-pinza-profesional-atlas.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0055.jpg"
+      "/products/tenaza-pinza-profesional-atlas.webp"
     ],
-    "description": "Tenaza Pinza Profesional Atlas. Características: Cromo vanadio, Mango ergonómico.",
+    "description": "Tenaza Pinza Profesional Atlas — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Cromo vanadio, Mango ergonómico. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Cromo vanadio",
       "Mango ergonómico"
@@ -2605,11 +2605,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 14,
-    "image": "/products/obed_IMG-20261228-WA0056.jpg",
+    "image": "/products/botas-altas-mujer-marron-con-hebilla-y-taco.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0056.jpg"
+      "/products/botas-altas-mujer-marron-con-hebilla-y-taco.webp"
     ],
-    "description": "Botas Altas Mujer Marrón con Hebilla y Taco. Características: Cierre lateral completo, Taco bloque.",
+    "description": "Botas Altas Mujer Marrón con Hebilla y Taco — Producto nuevo de nuestra sección Calzado en TiendaLibre. Características destacadas: Cierre lateral completo, Taco bloque. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Cierre lateral completo",
       "Taco bloque"
@@ -2629,11 +2629,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 17,
-    "image": "/products/obed_IMG-20261228-WA0057.jpg",
+    "image": "/products/batidora-de-mano-luma-bella-7-velocidades-180w.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0057.jpg"
+      "/products/batidora-de-mano-luma-bella-7-velocidades-180w.webp"
     ],
-    "description": "Batidora de Mano Luma Bella 7 Velocidades 180W. Características: 7 velocidades, 180W, Incluye batidores y amasadores.",
+    "description": "Batidora de Mano Luma Bella 7 Velocidades 180W — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: 7 velocidades, 180W, Incluye batidores y amasadores. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "7 velocidades, 180W",
       "Incluye batidores y amasadores"
@@ -2653,11 +2653,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 20,
-    "image": "/products/obed_IMG-20261228-WA0058.jpg",
+    "image": "/products/mini-parlante-bluetooth-rgb-greatnice-gts-1468.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0058.jpg"
+      "/products/mini-parlante-bluetooth-rgb-greatnice-gts-1468.webp"
     ],
-    "description": "Mini Parlante Bluetooth RGB Greatnice GTS-1468. Características: Anillo de luz RGB, Correa de transporte.",
+    "description": "Mini Parlante Bluetooth RGB Greatnice GTS-1468 — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Anillo de luz RGB, Correa de transporte. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Anillo de luz RGB",
       "Correa de transporte"
@@ -2677,11 +2677,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 23,
-    "image": "/products/obed_IMG-20261228-WA0059.jpg",
+    "image": "/products/botinetas-mujer-marron-taco-fino-con-hebillas.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0059.jpg"
+      "/products/botinetas-mujer-marron-taco-fino-con-hebillas.webp"
     ],
-    "description": "Botinetas Mujer Marrón Taco Fino con Hebillas. Características: Doble hebilla metálica, Cierre lateral.",
+    "description": "Botinetas Mujer Marrón Taco Fino con Hebillas — Producto nuevo de nuestra sección Calzado en TiendaLibre. Características destacadas: Doble hebilla metálica, Cierre lateral. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Doble hebilla metálica",
       "Cierre lateral"
@@ -2701,11 +2701,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 26,
-    "image": "/products/obed_IMG-20261228-WA0060.jpg",
+    "image": "/products/horno-electrico-lusqtoff-45-litros.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0060.jpg"
+      "/products/horno-electrico-lusqtoff-45-litros.webp"
     ],
-    "description": "Horno Eléctrico Lüsqtoff 45 Litros. Características: Capacidad 45 litros, Control de temperatura y timer.",
+    "description": "Horno Eléctrico Lüsqtoff 45 Litros — Producto nuevo de nuestra sección Electrodomésticos en TiendaLibre. Características destacadas: Capacidad 45 litros, Control de temperatura y timer. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Capacidad 45 litros",
       "Control de temperatura y timer"
@@ -2725,11 +2725,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 29,
-    "image": "/products/obed_IMG-20261228-WA0061.jpg",
+    "image": "/products/hidrolavadora-portatil-inalambrica-a-bateria.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0061.jpg"
+      "/products/hidrolavadora-portatil-inalambrica-a-bateria.webp"
     ],
-    "description": "Hidrolavadora Portátil Inalámbrica a Batería. Características: Inalámbrica con batería, Incluye manguera, filtro y rociador.",
+    "description": "Hidrolavadora Portátil Inalámbrica a Batería — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Inalámbrica con batería, Incluye manguera, filtro y rociador. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Inalámbrica con batería",
       "Incluye manguera, filtro y rociador"
@@ -2749,11 +2749,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 12,
-    "image": "/products/obed_IMG-20261228-WA0062.jpg",
+    "image": "/products/microondas-tramontina-digital-28-litros.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0062.jpg"
+      "/products/microondas-tramontina-digital-28-litros.webp"
     ],
-    "description": "Microondas Tramontina Digital 28 Litros. Características: Capacidad 28 litros, Panel digital con cocción rápida.",
+    "description": "Microondas Tramontina Digital 28 Litros — Producto nuevo de nuestra sección Electrodomésticos en TiendaLibre. Características destacadas: Capacidad 28 litros, Panel digital con cocción rápida. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Capacidad 28 litros",
       "Panel digital con cocción rápida"
@@ -2773,11 +2773,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 15,
-    "image": "/products/obed_IMG-20261228-WA0071.jpg",
+    "image": "/products/afeitadora-electrica-rotativa-dinax-style-3-cabezales.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0071.jpg"
+      "/products/afeitadora-electrica-rotativa-dinax-style-3-cabezales.webp"
     ],
-    "description": "Afeitadora Eléctrica Rotativa Dinax Style 3 Cabezales. Características: 3 cabezales flotantes, Recargable.",
+    "description": "Afeitadora Eléctrica Rotativa Dinax Style 3 Cabezales — Producto nuevo de nuestra sección Belleza y Salud en TiendaLibre. Características destacadas: 3 cabezales flotantes, Recargable. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "3 cabezales flotantes",
       "Recargable"
@@ -2797,11 +2797,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 18,
-    "image": "/products/obed_IMG-20261228-WA0072.jpg",
+    "image": "/products/parlante-portatil-bluetooth-con-linterna-led-lateral.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0072.jpg"
+      "/products/parlante-portatil-bluetooth-con-linterna-led-lateral.webp"
     ],
-    "description": "Parlante Portátil Bluetooth con Linterna LED Lateral. Características: Linterna integrada, Manija rígida de transporte.",
+    "description": "Parlante Portátil Bluetooth con Linterna LED Lateral — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Linterna integrada, Manija rígida de transporte. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Linterna integrada",
       "Manija rígida de transporte"
@@ -2821,11 +2821,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 21,
-    "image": "/products/obed_IMG-20261228-WA0073.jpg",
+    "image": "/products/comedero-bebedero-doble-elevado-para-mascotas-sweetheart.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0073.jpg"
+      "/products/comedero-bebedero-doble-elevado-para-mascotas-sweetheart.webp"
     ],
-    "description": "Comedero Bebedero Doble Elevado para Mascotas Sweetheart. Características: 2 bowls de acero inoxidable, Base elevada.",
+    "description": "Comedero Bebedero Doble Elevado para Mascotas Sweetheart — Producto nuevo de nuestra sección Mascotas en TiendaLibre. Características destacadas: 2 bowls de acero inoxidable, Base elevada. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "2 bowls de acero inoxidable",
       "Base elevada"
@@ -2845,11 +2845,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 24,
-    "image": "/products/obed_IMG-20261228-WA0077.jpg",
+    "image": "/products/timbre-inalambrico-inteligente-a-control-remoto.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0077.jpg"
+      "/products/timbre-inalambrico-inteligente-a-control-remoto.webp"
     ],
-    "description": "Timbre Inalámbrico Inteligente a Control Remoto. Características: Fácil instalación sin cables.",
+    "description": "Timbre Inalámbrico Inteligente a Control Remoto — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Fácil instalación sin cables. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Fácil instalación sin cables"
     ]
@@ -2868,11 +2868,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 27,
-    "image": "/products/obed_IMG-20261228-WA0081.jpg",
+    "image": "/products/heladera-con-freezer-drean.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0081.jpg"
+      "/products/heladera-con-freezer-drean.webp"
     ],
-    "description": "Heladera con Freezer Drean. Características: Doble puerta con freezer superior.",
+    "description": "Heladera con Freezer Drean — Producto nuevo de nuestra sección Electrodomésticos en TiendaLibre. Características destacadas: Doble puerta con freezer superior. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Doble puerta con freezer superior"
     ]
@@ -2891,11 +2891,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 10,
-    "image": "/products/obed_IMG-20261228-WA0083.jpg",
+    "image": "/products/hidrolavadora-electrica-trent.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0083.jpg"
+      "/products/hidrolavadora-electrica-trent.webp"
     ],
-    "description": "Hidrolavadora Eléctrica Trent. Características: Incluye rociador de espuma y lanza.",
+    "description": "Hidrolavadora Eléctrica Trent — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Incluye rociador de espuma y lanza. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Incluye rociador de espuma y lanza"
     ]
@@ -2914,11 +2914,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 13,
-    "image": "/products/obed_IMG-20261228-WA0084.jpg",
+    "image": "/products/freezer-horizontal-enova-300-litros.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0084.jpg"
+      "/products/freezer-horizontal-enova-300-litros.webp"
     ],
-    "description": "Freezer Horizontal Enova 300 Litros. Características: Capacidad 300 litros, Ruedas de traslado.",
+    "description": "Freezer Horizontal Enova 300 Litros — Producto nuevo de nuestra sección Electrodomésticos en TiendaLibre. Características destacadas: Capacidad 300 litros, Ruedas de traslado. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Capacidad 300 litros",
       "Ruedas de traslado"
@@ -2938,11 +2938,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 16,
-    "image": "/products/obed_IMG-20261228-WA0085.jpg",
+    "image": "/products/bicicleta-paseo-dama-rodado-26-con-canasto.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0085.jpg"
+      "/products/bicicleta-paseo-dama-rodado-26-con-canasto.webp"
     ],
-    "description": "Bicicleta Paseo Dama Rodado 26 con Canasto. Características: Rodado 26 cuadro M hierro, Canasto y portaequipaje.",
+    "description": "Bicicleta Paseo Dama Rodado 26 con Canasto — Producto nuevo de nuestra sección Bicicletas y Rodados en TiendaLibre. Características destacadas: Rodado 26 cuadro M hierro, Canasto y portaequipaje. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Rodado 26 cuadro M hierro",
       "Canasto y portaequipaje"
@@ -2962,11 +2962,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 19,
-    "image": "/products/obed_IMG-20261228-WA0088.jpg",
+    "image": "/products/bicicleta-infantil-hot-wheels-rodado-16-benotto.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0088.jpg"
+      "/products/bicicleta-infantil-hot-wheels-rodado-16-benotto.webp"
     ],
-    "description": "Bicicleta Infantil Hot Wheels Rodado 16 Benotto. Características: Rodado 16, Edad recomendada +5 años.",
+    "description": "Bicicleta Infantil Hot Wheels Rodado 16 Benotto — Producto nuevo de nuestra sección Bicicletas y Rodados en TiendaLibre. Características destacadas: Rodado 16, Edad recomendada +5 años. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Rodado 16",
       "Edad recomendada +5 años"
@@ -2986,11 +2986,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 22,
-    "image": "/products/obed_IMG-20261228-WA0089.jpg",
+    "image": "/products/mesa-plegable-portatil-para-notebook-desayuno.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0089.jpg"
+      "/products/mesa-plegable-portatil-para-notebook-desayuno.webp"
     ],
-    "description": "Mesa Plegable Portátil para Notebook / Desayuno. Características: Ranura para tablet/celular, Patas plegables.",
+    "description": "Mesa Plegable Portátil para Notebook / Desayuno — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Ranura para tablet/celular, Patas plegables. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Ranura para tablet/celular",
       "Patas plegables"
@@ -3010,11 +3010,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 25,
-    "image": "/products/obed_IMG-20261228-WA0090.jpg",
+    "image": "/products/bolso-transportador-mochila-capsula-para-mascotas.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0090.jpg"
+      "/products/bolso-transportador-mochila-capsula-para-mascotas.webp"
     ],
-    "description": "Bolso Transportador Mochila Cápsula para Mascotas. Características: Ventana burbuja acrílica, Orificios de ventilación.",
+    "description": "Bolso Transportador Mochila Cápsula para Mascotas — Producto nuevo de nuestra sección Mascotas en TiendaLibre. Características destacadas: Ventana burbuja acrílica, Orificios de ventilación. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Ventana burbuja acrílica",
       "Orificios de ventilación"
@@ -3034,11 +3034,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 28,
-    "image": "/products/obed_IMG-20261228-WA0091.jpg",
+    "image": "/products/triciclo-infanti-con-capota-y-barral.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0091.jpg"
+      "/products/triciclo-infanti-con-capota-y-barral.webp"
     ],
-    "description": "Triciclo Infanti con Capota y Barral. Características: Capota solar y manija direccional, Canasto trasero.",
+    "description": "Triciclo Infanti con Capota y Barral — Producto nuevo de nuestra sección Bicicletas y Rodados en TiendaLibre. Características destacadas: Capota solar y manija direccional, Canasto trasero. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Capota solar y manija direccional",
       "Canasto trasero"
@@ -3058,11 +3058,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 11,
-    "image": "/products/obed_IMG-20261228-WA0092.jpg",
+    "image": "/products/motosierra-naftera-gardenplus-gp.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0092.jpg"
+      "/products/motosierra-naftera-gardenplus-gp.webp"
     ],
-    "description": "Motosierra Naftera Gardenplus GP. Características: Motor naftero, Uso jardinería y poda.",
+    "description": "Motosierra Naftera Gardenplus GP — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Motor naftero, Uso jardinería y poda. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Motor naftero",
       "Uso jardinería y poda"
@@ -3082,11 +3082,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 14,
-    "image": "/products/obed_IMG-20261228-WA0093.jpg",
+    "image": "/products/estante-organizador-de-bano-sobre-inodoro-3-niveles.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0093.jpg"
+      "/products/estante-organizador-de-bano-sobre-inodoro-3-niveles.webp"
     ],
-    "description": "Estante Organizador de Baño Sobre Inodoro 3 Niveles. Características: 3 estantes amplios, Aprovecha el espacio sobre el inodoro.",
+    "description": "Estante Organizador de Baño Sobre Inodoro 3 Niveles — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 3 estantes amplios, Aprovecha el espacio sobre el inodoro. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "3 estantes amplios",
       "Aprovecha el espacio sobre el inodoro"
@@ -3106,11 +3106,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 17,
-    "image": "/products/obed_IMG-20261228-WA0094.jpg",
+    "image": "/products/perchero-zapatero-metalico-4-niveles-30x155x30cm.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0094.jpg"
+      "/products/perchero-zapatero-metalico-4-niveles-30x155x30cm.webp"
     ],
-    "description": "Perchero Zapatero Metálico 4 Niveles (30x155x30cm). Características: Estructura metálica negra, Medidas: 30x155x30 cm.",
+    "description": "Perchero Zapatero Metálico 4 Niveles (30x155x30cm) — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Estructura metálica negra, Medidas: 30x155x30 cm. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Estructura metálica negra",
       "Medidas: 30x155x30 cm"
@@ -3130,11 +3130,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 20,
-    "image": "/products/obed_IMG-20261228-WA0095.jpg",
+    "image": "/products/perchero-esquinero-organizador-3-estantes.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0095.jpg"
+      "/products/perchero-esquinero-organizador-3-estantes.webp"
     ],
-    "description": "Perchero Esquinero Organizador 3 Estantes. Características: Diseño esquinero, 3 estantes + ganchos.",
+    "description": "Perchero Esquinero Organizador 3 Estantes — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Diseño esquinero, 3 estantes + ganchos. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Diseño esquinero",
       "3 estantes + ganchos"
@@ -3154,11 +3154,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 23,
-    "image": "/products/obed_IMG-20261228-WA0096.jpg",
+    "image": "/products/soporte-fijo-de-pared-para-tv-26-a-63.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0096.jpg"
+      "/products/soporte-fijo-de-pared-para-tv-26-a-63.webp"
     ],
-    "description": "Soporte Fijo de Pared para TV 26\" a 63\". Características: Para TVs de 26\" a 63\", Incluye kit de tornillos.",
+    "description": "Soporte Fijo de Pared para TV 26\" a 63\" — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Para TVs de 26\" a 63\", Incluye kit de tornillos. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Para TVs de 26\" a 63\"",
       "Incluye kit de tornillos"
@@ -3178,11 +3178,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 26,
-    "image": "/products/obed_IMG-20261228-WA0097.jpg",
+    "image": "/products/soporte-articulado-movil-de-pared-para-tv.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0097.jpg"
+      "/products/soporte-articulado-movil-de-pared-para-tv.webp"
     ],
-    "description": "Soporte Articulado Móvil de Pared para TV. Características: Brazo articulado extensible, Incluye tornillería.",
+    "description": "Soporte Articulado Móvil de Pared para TV — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Brazo articulado extensible, Incluye tornillería. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Brazo articulado extensible",
       "Incluye tornillería"
@@ -3202,11 +3202,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 29,
-    "image": "/products/obed_IMG-20261228-WA0098.jpg",
+    "image": "/products/estereo-auto-suono-bluetooth-usb-fm-con-control-remoto.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0098.jpg"
+      "/products/estereo-auto-suono-bluetooth-usb-fm-con-control-remoto.webp"
     ],
-    "description": "Estéreo Auto Suono Bluetooth USB FM con Control Remoto. Características: 60Wx4, Bluetooth, USB, SD, FM, Incluye control remoto.",
+    "description": "Estéreo Auto Suono Bluetooth USB FM con Control Remoto — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: 60Wx4, Bluetooth, USB, SD, FM, Incluye control remoto. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "60Wx4, Bluetooth, USB, SD, FM",
       "Incluye control remoto"
@@ -3226,11 +3226,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 12,
-    "image": "/products/obed_IMG-20261228-WA0099.jpg",
+    "image": "/products/atornillador-inalambrico-usb-con-maletin-y-puntas.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0099.jpg"
+      "/products/atornillador-inalambrico-usb-con-maletin-y-puntas.webp"
     ],
-    "description": "Atornillador Inalámbrico USB con Maletín y Puntas. Características: Carga USB, Maletín con puntas, tubos y alargue flexible.",
+    "description": "Atornillador Inalámbrico USB con Maletín y Puntas — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Carga USB, Maletín con puntas, tubos y alargue flexible. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Carga USB",
       "Maletín con puntas, tubos y alargue flexible"
@@ -3250,11 +3250,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 15,
-    "image": "/products/obed_IMG-20261228-WA0100.jpg",
+    "image": "/products/zapatero-organizador-movil-con-rueditas-4-niveles.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0100.jpg"
+      "/products/zapatero-organizador-movil-con-rueditas-4-niveles.webp"
     ],
-    "description": "Zapatero Organizador Móvil con Rueditas 4 Niveles. Características: Medidas: 57x72x19 cm, Con rueditas.",
+    "description": "Zapatero Organizador Móvil con Rueditas 4 Niveles — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: Medidas: 57x72x19 cm, Con rueditas. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Medidas: 57x72x19 cm",
       "Con rueditas"
@@ -3274,11 +3274,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 18,
-    "image": "/products/obed_IMG-20261228-WA0101.jpg",
+    "image": "/products/aro-de-luz-rgb-30cm-con-tripode.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0101.jpg"
+      "/products/aro-de-luz-rgb-30cm-con-tripode.webp"
     ],
-    "description": "Aro de Luz RGB 30cm con Trípode. Características: Diámetro 30 cm, Tonalidades RGB + luz cálida/fría.",
+    "description": "Aro de Luz RGB 30cm con Trípode — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Diámetro 30 cm, Tonalidades RGB + luz cálida/fría. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Diámetro 30 cm",
       "Tonalidades RGB + luz cálida/fría"
@@ -3298,11 +3298,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 21,
-    "image": "/products/obed_IMG-20261228-WA0102.jpg",
+    "image": "/products/parlante-portatil-greatnice-gts-1591-12-rgb-microfono.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0102.jpg"
+      "/products/parlante-portatil-greatnice-gts-1591-12-rgb-microfono.webp"
     ],
-    "description": "Parlante Portátil Greatnice GTS-1591 12\" RGB + Micrófono. Características: Woofer 12 pulgadas con carrito, Incluye micrófono y control remoto.",
+    "description": "Parlante Portátil Greatnice GTS-1591 12\" RGB + Micrófono — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Woofer 12 pulgadas con carrito, Incluye micrófono y control remoto. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Woofer 12 pulgadas con carrito",
       "Incluye micrófono y control remoto"
@@ -3322,11 +3322,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 24,
-    "image": "/products/obed_IMG-20261228-WA0104.jpg",
+    "image": "/products/triciclo-infanti-azul-con-capota-y-barral.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0104.jpg"
+      "/products/triciclo-infanti-azul-con-capota-y-barral.webp"
     ],
-    "description": "Triciclo Infanti Azul con Capota y Barral. Características: Capota plegable y apoya pies, Manija direccional.",
+    "description": "Triciclo Infanti Azul con Capota y Barral — Producto nuevo de nuestra sección Bicicletas y Rodados en TiendaLibre. Características destacadas: Capota plegable y apoya pies, Manija direccional. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Capota plegable y apoya pies",
       "Manija direccional"
@@ -3346,11 +3346,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 27,
-    "image": "/products/obed_IMG-20261228-WA0107.jpg",
+    "image": "/products/balanza-comercial-digital-parana-pa-110-hasta-40kg.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0107.jpg"
+      "/products/balanza-comercial-digital-parana-pa-110-hasta-40kg.webp"
     ],
-    "description": "Balanza Comercial Digital Parana PA-110 hasta 40kg. Características: Capacidad máxima 40 kg, Batería recargable y visor doble.",
+    "description": "Balanza Comercial Digital Parana PA-110 hasta 40kg — Producto nuevo de nuestra sección Tecnología y Audio en TiendaLibre. Características destacadas: Capacidad máxima 40 kg, Batería recargable y visor doble. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Capacidad máxima 40 kg",
       "Batería recargable y visor doble"
@@ -3370,11 +3370,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 10,
-    "image": "/products/obed_IMG-20261228-WA0108.jpg",
+    "image": "/products/mixer-hand-blender-raf-r789.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0108.jpg"
+      "/products/mixer-hand-blender-raf-r789.webp"
     ],
-    "description": "Mixer Hand Blender RAF R789. Características: Batidora de inmersión, Fácil limpieza.",
+    "description": "Mixer Hand Blender RAF R789 — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Batidora de inmersión, Fácil limpieza. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 3 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Batidora de inmersión",
       "Fácil limpieza"
@@ -3394,11 +3394,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 13,
-    "image": "/products/obed_IMG-20261228-WA0109.jpg",
+    "image": "/products/licuadora-electrica-prohome-ka-2020-1-5l.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0109.jpg"
+      "/products/licuadora-electrica-prohome-ka-2020-1-5l.webp"
     ],
-    "description": "Licuadora Eléctrica ProHome KA-2020 1.5L. Características: Jarra 1500ml, 5 velocidades + pulso.",
+    "description": "Licuadora Eléctrica ProHome KA-2020 1.5L — Producto nuevo de nuestra sección Bazar y Cocina en TiendaLibre. Características destacadas: Jarra 1500ml, 5 velocidades + pulso. Disponible para retiro en persona o envío a coordinar en Resistencia, Chaco y alrededores. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Jarra 1500ml",
       "5 velocidades + pulso"
@@ -3418,11 +3418,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 16,
-    "image": "/products/obed_IMG-20261228-WA0112.jpg",
+    "image": "/products/ventilador-industrial-de-pie-y-pared-3-paletas-eifel.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0112.jpg"
+      "/products/ventilador-industrial-de-pie-y-pared-3-paletas-eifel.webp"
     ],
-    "description": "Ventilador Industrial de Pie y Pared 3 Paletas Eifel. Características: 3 paletas metálicas, Uso de pie o pared.",
+    "description": "Ventilador Industrial de Pie y Pared 3 Paletas Eifel — Producto nuevo de nuestra sección Hogar y Verano en TiendaLibre. Características destacadas: 3 paletas metálicas, Uso de pie o pared. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "3 paletas metálicas",
       "Uso de pie o pared"
@@ -3442,11 +3442,11 @@ const RAW_PRODUCTS = [
     "badge": "NUEVO INGRESO",
     "condition": "Nuevo",
     "stock": 19,
-    "image": "/products/obed_IMG-20261228-WA0113.jpg",
+    "image": "/products/aspiradora-tambor-acero-inoxidable-lusqtoff.webp",
     "images": [
-      "/products/obed_IMG-20261228-WA0113.jpg"
+      "/products/aspiradora-tambor-acero-inoxidable-lusqtoff.webp"
     ],
-    "description": "Aspiradora Tambor Acero Inoxidable Lüsqtoff. Características: Tanque acero inoxidable, Con ruedas y manguera.",
+    "description": "Aspiradora Tambor Acero Inoxidable Lüsqtoff — Producto nuevo de nuestra sección Herramientas y Jardín en TiendaLibre. Características destacadas: Tanque acero inoxidable, Con ruedas y manguera. Cuenta con envío gratis a domicilio o retiro sin cargo en Resistencia, Chaco. Podés pagarlo en hasta 6 cuotas sin interés, efectivo o transferencia. Pedilo directo por WhatsApp con atención personalizada.",
     "specs": [
       "Tanque acero inoxidable",
       "Con ruedas y manguera"

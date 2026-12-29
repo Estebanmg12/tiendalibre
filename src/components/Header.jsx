@@ -18,24 +18,19 @@ export default function Header({
     <header className="ml-header">
       <div className="container">
         <div className="ml-header-top">
-          <div
+          <a
+            href="/"
             className="ml-logo"
-            onClick={() => {
+            onClick={(e) => {
+              e.preventDefault();
               onSelectCategory('todas');
               onSearchChange('');
             }}
-            role="button"
-            tabIndex={0}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter') {
-                onSelectCategory('todas');
-                onSearchChange('');
-              }
-            }}
+            style={{ textDecoration: 'none', color: 'inherit' }}
           >
             <span className="ml-logo-badge">TL</span>
             <span>{STORE_CONFIG.name}</span>
-          </div>
+          </a>
 
           <form
             className="ml-search-form"
@@ -87,18 +82,25 @@ export default function Header({
           </div>
 
           <nav className="ml-nav-links" aria-label="Categorías">
-            {CATEGORIES.map((cat) => (
-              <button
-                key={cat.id}
-                type="button"
-                className={`ml-nav-link ${
-                  selectedCategory === cat.id ? 'active' : ''
-                }`}
-                onClick={() => onSelectCategory(cat.id)}
-              >
-                {cat.label}
-              </button>
-            ))}
+            {CATEGORIES.map((cat) => {
+              const href = cat.id === 'todas' ? '/' : `/categoria/${cat.id}`;
+              return (
+                <a
+                  key={cat.id}
+                  href={href}
+                  className={`ml-nav-link ${
+                    selectedCategory === cat.id ? 'active' : ''
+                  }`}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onSelectCategory(cat.id);
+                  }}
+                  style={{ textDecoration: 'none' }}
+                >
+                  {cat.label}
+                </a>
+              );
+            })}
           </nav>
         </div>
       </div>

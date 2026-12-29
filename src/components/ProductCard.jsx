@@ -78,7 +78,19 @@ export default function ProductCard({ product, onOpenProduct, onAddToCart }) {
           </div>
         )}
 
-        <h3 className="ml-card-title">{product.title}</h3>
+        <h3 className="ml-card-title">
+          <a
+            href={`/producto/${product.id}`}
+            onClick={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              onOpenProduct(product);
+            }}
+            style={{ color: 'inherit', textDecoration: 'none' }}
+          >
+            {product.title}
+          </a>
+        </h3>
 
         <div className="ml-card-rating">
           <Star size={13} fill="#3483FA" color="#3483FA" />
