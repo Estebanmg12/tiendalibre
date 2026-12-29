@@ -186,6 +186,10 @@ export default function App() {
                   src={featuredDeal.image}
                   alt={featuredDeal.title}
                   className="ml-hero-highlight-img"
+                  width="92"
+                  height="92"
+                  fetchPriority="high"
+                  decoding="async"
                 />
                 <div>
                   <div

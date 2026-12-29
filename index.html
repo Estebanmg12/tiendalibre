@@ -3,11 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TiendaLibre — Comprá rápido y pedí por WhatsApp</title>
+    <title>TiendaLibre — Catálogo en Resistencia, Chaco | Pedí por WhatsApp</title>
     <meta
       name="description"
       content="TiendaLibre — Comprá fácil y pedí directo por WhatsApp. Catálogo de productos en Resistencia, Chaco."
     />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tiendalibre.appstudiodev.workers.dev/" />
     <meta name="theme-color" content="#ffe600" />
 
     <!-- Favicon e íconos de aplicación -->
@@ -66,6 +68,49 @@
       href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400..800;1,6..12,400..700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Datos estructurados (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Store",
+            "@id": "https://tiendalibre.appstudiodev.workers.dev/#store",
+            "name": "TiendaLibre",
+            "description": "Catálogo de productos con pedido directo por WhatsApp en Resistencia, Chaco.",
+            "url": "https://tiendalibre.appstudiodev.workers.dev/",
+            "image": "https://tiendalibre.appstudiodev.workers.dev/og-image.jpg",
+            "telephone": "+5493624682470",
+            "priceRange": "$$",
+            "currenciesAccepted": "ARS",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Resistencia",
+              "addressRegion": "Chaco",
+              "addressCountry": "AR"
+            },
+            "areaServed": {
+              "@type": "City",
+              "name": "Resistencia"
+            },
+            "sameAs": [
+              "https://wa.me/5493624682470"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://tiendalibre.appstudiodev.workers.dev/#website",
+            "url": "https://tiendalibre.appstudiodev.workers.dev/",
+            "name": "TiendaLibre",
+            "inLanguage": "es-AR",
+            "publisher": {
+              "@id": "https://tiendalibre.appstudiodev.workers.dev/#store"
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

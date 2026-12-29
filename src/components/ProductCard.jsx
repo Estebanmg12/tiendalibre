@@ -40,7 +40,10 @@ export default function ProductCard({ product, onOpenProduct, onAddToCart }) {
           src={product.image}
           alt={product.title}
           className="ml-card-img"
+          width="240"
+          height="240"
           loading="lazy"
+          decoding="async"
         />
         {product.badge && <span className="ml-card-badge">{product.badge}</span>}
       </div>

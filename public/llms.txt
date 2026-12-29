@@ -1,0 +1,23 @@
+# TiendaLibre
+
+> Catálogo online de productos con pedido directo por WhatsApp en Resistencia, Chaco, Argentina.
+
+## Información de la tienda
+- **Nombre:** TiendaLibre
+- **Ubicación:** Resistencia, Chaco, Argentina
+- **WhatsApp de pedidos y atención:** +54 9 3624682470
+- **Sitio web:** https://tiendalibre.appstudiodev.workers.dev/
+- **Moneda:** ARS ($)
+
+## Categorías del catálogo
+- Bazar y Cocina
+- Electrodomésticos
+- Hogar y Verano
+- Tecnología y Audio
+- Herramientas y Jardín
+- Termos y Conservadoras
+- Belleza y Salud
+- Bicicletas y Rodados
+- Calzado
+- Mascotas
+- Librería
